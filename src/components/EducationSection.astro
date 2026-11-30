@@ -52,7 +52,20 @@ const ui = UI[lang]
                   {entry.thesis && (
                     <div class="edu-thesis">
                       <span class="i-material-symbols:menu-book icon thesis-icon" style="font-size:18px;width:18px;height:18px" aria-hidden="true"></span>
-                      <span>{entry.thesis}</span>
+                      {entry.thesisLink ? (
+                        <a
+                          href={entry.thesisLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="edu-thesis-link"
+                          aria-label={`${entry.thesis} (${ui.hero.newTab})`}
+                        >
+                          <span>{entry.thesis}</span>
+                          <span class="i-material-symbols:arrow-outward icon" style="font-size:15px;width:15px;height:15px" aria-hidden="true"></span>
+                        </a>
+                      ) : (
+                        <span>{entry.thesis}</span>
+                      )}
                     </div>
                   )}
                   {entry.notes?.map((note) => (

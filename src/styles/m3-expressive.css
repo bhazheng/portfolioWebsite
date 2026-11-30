@@ -970,6 +970,14 @@ button.project-card {
   background: rgb(var(--v-theme-primary-container));
   color: rgb(var(--v-theme-on-primary-container));
 }
+.project-dialog-header.art-secondary {
+  background: rgb(var(--v-theme-secondary-container));
+  color: rgb(var(--v-theme-on-secondary-container));
+}
+.project-dialog-header.art-tertiary {
+  background: rgb(var(--v-theme-tertiary-container));
+  color: rgb(var(--v-theme-on-tertiary-container));
+}
 .project-dialog-header.art-eva-orange {
   background: rgb(var(--v-theme-eva-orange-container));
   color: rgb(var(--v-theme-on-eva-orange-container));
@@ -1073,6 +1081,31 @@ button.project-card {
 }
 .project-dialog-footer .project-tags {
   margin-top: 0;
+}
+.project-dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.edu-thesis-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  text-underline-offset: 3px;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  flex-wrap: wrap;
+  transition: text-decoration-color var(--m3e-dur-fast-effects) var(--m3e-spring-fast-effects);
+}
+.edu-thesis-link:hover,
+.edu-thesis-link:focus-visible {
+  text-decoration-color: currentColor;
+}
+.edu-thesis-link .icon {
+  align-self: center;
+  opacity: 0.78;
 }
 
 @media (max-width: 767px) {

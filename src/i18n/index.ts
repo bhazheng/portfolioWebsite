@@ -48,6 +48,8 @@ export interface UiStrings {
     approach: string
     outcome: string
     viewGithub: string
+    visitWebsite: string
+    readPaper: string
   }
   skills: { heading: string; subtitle: string }
   contact: { heading: string; subtitle: string; copy: string; copied: string; whatsappHint: string; cvHint: string }
@@ -110,13 +112,15 @@ export const UI: Record<Locale, UiStrings> = {
     },
     projects: {
       heading: 'Projects',
-      subtitle: 'Some of my work in analytics, machine learning, and data storytelling.',
+      subtitle: 'Some of my work in analytics, machine learning, and web development.',
       openCaseStudy: 'Open case study',
       close: 'Close dialog',
       problem: 'Problem',
       approach: 'Approach',
       outcome: 'Outcome',
-      viewGithub: 'View on GitHub'
+      viewGithub: 'View on GitHub',
+      visitWebsite: 'Visit website',
+      readPaper: 'Read paper'
     },
     skills: {
       heading: 'Skills',
@@ -183,13 +187,15 @@ export const UI: Record<Locale, UiStrings> = {
     },
     projects: {
       heading: 'Proyek',
-      subtitle: 'Sebagian karya saya di bidang analitik, machine learning, dan data storytelling.',
+      subtitle: 'Sebagian karya saya di bidang analitik, machine learning, dan pengembangan web.',
       openCaseStudy: 'Buka studi kasus',
       close: 'Tutup dialog',
       problem: 'Masalah',
       approach: 'Pendekatan',
       outcome: 'Hasil',
-      viewGithub: 'Lihat di GitHub'
+      viewGithub: 'Lihat di GitHub',
+      visitWebsite: 'Kunjungi situs',
+      readPaper: 'Baca jurnal'
     },
     skills: {
       heading: 'Keahlian',

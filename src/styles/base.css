@@ -40,6 +40,30 @@
 /* 5th skill card spans the full row (a 2-col grid would leave an orphan). */
 .skills-grid > .skill-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
+/* Odd last project card spans the full row on desktop as a horizontal card (no orphan). */
+@media (min-width: 768px) {
+  .project-grid > .project-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(260px, 0.42fr) minmax(0, 1fr);
+    align-items: stretch;
+  }
+  .project-grid > .project-card:last-child:nth-child(odd) .project-art {
+    height: auto;
+    min-height: 220px;
+    margin: 8px 0 8px 8px;
+  }
+  .project-grid > .project-card:last-child:nth-child(odd) .project-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 26px 28px;
+  }
+  .project-grid > .project-card:last-child:nth-child(odd) .project-content p {
+    min-height: 0;
+  }
+}
+
 /* Skills are name-only: render each list as wrapping tonal chips. */
 .skill-list { display: flex; flex-wrap: wrap; gap: 8px; }
 .skill-list li,

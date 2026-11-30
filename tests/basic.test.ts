@@ -52,6 +52,20 @@ describe.each(PAGES)('one-page sections ($lang)', ({ lang, page }) => {
     expect(html).toContain('href="/id/"')
     expect(html).toContain('aria-current="true"')
   })
+
+  it('renders project cards and dialogs with real repo, paper, and website links', async () => {
+    const html = await render(page)
+    expect(html).toContain('data-project-open="afacokelat"')
+    expect(html).toContain('id="project-dialog-afacokelat"')
+    expect(html).toContain('href="https://afacokelat.com/"')
+    expect(html).toContain('href="https://github.com/bhazheng/Semar_Machine_Learning"')
+    expect(html).toContain('href="https://github.com/bhazheng/thesis-project"')
+    expect(html).toContain('href="https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/view/14709"')
+    expect(html).toContain('data-project-open="ihsg-prediction"')
+    expect(html).toContain('href="https://github.com/bhazheng/IHSG-stock-prediction"')
+    expect(html).toContain(UI[lang].projects.visitWebsite)
+    expect(html).toContain(UI[lang].projects.readPaper)
+  })
 })
 
 describe('i18n parity', () => {
@@ -68,10 +82,10 @@ describe('i18n parity', () => {
     for (const l of rest) {
       expect(shape(EXPERIENCE[l], r => [r.current, r.bullets.length, r.metrics.length, r.tech.length, !!r.team]))
         .toEqual(shape(EXPERIENCE[base], r => [r.current, r.bullets.length, r.metrics.length, r.tech.length, !!r.team]))
-      expect(shape(EDUCATION[l], r => [r.notes?.length ?? 0, !!r.thesis, r.tech.length]))
-        .toEqual(shape(EDUCATION[base], r => [r.notes?.length ?? 0, !!r.thesis, r.tech.length]))
-      expect(shape(PROJECTS[l], r => [r.glyph, r.artClass, r.link, r.tech.length, r.highlights.map((h: any) => h.value.replace(/[.,]/g, ''))]))
-        .toEqual(shape(PROJECTS[base], r => [r.glyph, r.artClass, r.link, r.tech.length, r.highlights.map((h: any) => h.value.replace(/[.,]/g, ''))]))
+      expect(shape(EDUCATION[l], r => [r.notes?.length ?? 0, !!r.thesis, r.thesisLink ?? null, r.tech.length]))
+        .toEqual(shape(EDUCATION[base], r => [r.notes?.length ?? 0, !!r.thesis, r.thesisLink ?? null, r.tech.length]))
+      expect(shape(PROJECTS[l], r => [r.glyph, r.artClass, r.link, r.linkKind, r.secondaryLink ?? null, r.tech.length, r.highlights.map((h: any) => h.value.replace(/[.,]/g, ''))]))
+        .toEqual(shape(PROJECTS[base], r => [r.glyph, r.artClass, r.link, r.linkKind, r.secondaryLink ?? null, r.tech.length, r.highlights.map((h: any) => h.value.replace(/[.,]/g, ''))]))
       expect(shape(SKILL_CATEGORIES[l], r => [r.icon, r.color, r.skills.map((s: any) => s.id)]))
         .toEqual(shape(SKILL_CATEGORIES[base], r => [r.icon, r.color, r.skills.map((s: any) => s.id)]))
     }

@@ -14,6 +14,7 @@ export interface EducationEntry {
   credential: string
   description: string
   thesis?: string
+  thesisLink?: string
   notes?: EducationNote[]
   tech: string[]
 }
@@ -29,6 +30,7 @@ export const EDUCATION: Record<Locale, EducationEntry[]> = {
       credential: 'GPA 3.77 / 4.00',
       description: 'Coursework in Business Process Modeling, Information Systems Analysis and Design, Strategic IS Planning, Enterprise Architecture, IS Project Management, Quantitative & Qualitative Analysis, and Data Visualization.',
       thesis: 'Thesis: "Sentiment Analysis of Ajaib Kripto App Reviews Using IndoBERT and Root Cause Analysis."',
+      thesisLink: 'https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/view/14709',
       notes: [
         { icon: 'i-material-symbols:groups', text: 'Staff of Creative Division and Master of Ceremony, Bima Sakti 3.0 (Jul 2022 — Dec 2022).' }
       ],
@@ -60,6 +62,7 @@ export const EDUCATION: Record<Locale, EducationEntry[]> = {
       description: 'Mata kuliah: Pemodelan Proses Bisnis, Analisis dan Desain Sistem Informasi, Perencanaan Strategis SI, Arsitektur Enterprise, Manajemen Proyek SI, Analisis Kuantitatif & Kualitatif, dan Visualisasi Data.',
       // Official thesis title is quoted as it appears on the CV (English); not re-translated.
       thesis: 'Skripsi: "Sentiment Analysis of Ajaib Kripto App Reviews Using IndoBERT and Root Cause Analysis."',
+      thesisLink: 'https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/view/14709',
       notes: [
         { icon: 'i-material-symbols:groups', text: 'Staf Divisi Kreatif dan Master of Ceremony, Bima Sakti 3.0 (Jul 2022 — Des 2022).' }
       ],
