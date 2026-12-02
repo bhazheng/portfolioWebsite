@@ -1,5 +1,12 @@
 # Repository Guidelines
 
+## Agent Orchestration
+
+When orchestrating work or delegating subagent tasks in T3 Code:
+
+- **Orchestrator**: **Gemini 4 Neon** (`gemini-4-neon`) on **Antigravity1** (`providerInstanceId: "antigravity"`). Use for planning, coordination, synthesis, and small direct edits.
+- **Subagents**: **Gemini 4 Hydrogen** (`gemini-4-hydrogen`) on **Antigravity2** (`providerInstanceId: "antigravity_2"`) and **Antigravity3** (`providerInstanceId: "antigravity_antigravity3"`). Delegate subagent work via `delegate_task` targeting `antigravity_2` or `antigravity_antigravity3` with `model: "gemini-4-hydrogen"` (distribute parallel subagents across both instances).
+
 ## Project Overview
 
 Personal portfolio website for **Akbar Lucky Basuki** (Business Analyst & Data Storyteller). A single-page, fully prerendered, **bilingual (English / Indonesian)** **Astro 7** site themed in Material Design 3 color roles with an Egyptian Blue / Stone Blue / Scarlet Red palette (the earlier EVA-01 palette is retired). The UI/UX is inspired by https://rei.my.id/ — floating pill navigation, editorial section headings, filled tonal cards (no outlines), vector SVG accessories, and a sticker-style hero portrait. Deployed to Cloudflare as static assets via `wrangler`.
