@@ -8,7 +8,7 @@ export default defineConfig({
     'i-material-symbols:school', 'i-material-symbols:psychology', 'i-material-symbols:mail',
     'i-material-symbols:monitoring', 'i-material-symbols:dashboard',
     'i-material-symbols:database', 'i-material-symbols:neurology',
-    'i-material-symbols:image-search', 'i-material-symbols:storefront', 'i-material-symbols:candlestick-chart', 'i-material-symbols:gavel',
+    'i-material-symbols:image-search', 'i-material-symbols:storefront', 'i-material-symbols:candlestick-chart', 'i-material-symbols:graphic-eq', 'i-material-symbols:gavel',
     'i-material-symbols:groups', 'i-material-symbols:translate', 'i-material-symbols:workspace-premium',
     'i-material-symbols:light-mode', 'i-material-symbols:dark-mode',
     'i-material-symbols:content-copy', 'i-material-symbols:check',
