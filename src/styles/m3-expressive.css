@@ -67,7 +67,7 @@ html {
   outline-width: 3px;
 }
 
-/* Expressive accent text: full-opacity `tertiary-soft` (#ff8a78 dark, #b81e10 light) for data/role text; `primary-container` cards keep `on-surface` untouched. */
+/* Expressive accent text: full-opacity `tertiary-soft` (#b51d4f light, #ffb4a7 dark) for data/role text; `primary-container` cards keep `on-surface` untouched. */
 .hero-intro,
 .exp-entry:not(.current) .exp-role-row h4,
 .edu-entry:not(:first-child) .edu-program,
@@ -502,10 +502,10 @@ html[data-theme='light'] .exp-entry:not(.current) .metric-tile .metric-value {
   --social-color: #ffffff;
 }
 html[data-theme='light'] .hero-socials .btn--small:has(.brand-linkedin) {
-  --social-color: #0a66c2;
+  --social-color: #0854a0;
 }
 html[data-theme='light'] .hero-socials .btn--small:has(.brand-whatsapp) {
-  --social-color: #0f7a3f;
+  --social-color: #0b6434;
 }
 html[data-theme='light'] .hero-socials .btn--small:has([class*='i-mdi:github']) {
   --social-color: #1f2328;
@@ -943,7 +943,7 @@ button.project-card {
   }
 }
 .project-dialog::backdrop {
-  background: rgba(8, 13, 24, 0.68);
+  background: rgba(9, 14, 27, 0.68);
   opacity: 0;
   transition:
     opacity var(--m3e-dur-default-effects) var(--m3e-spring-default-effects),

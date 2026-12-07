@@ -5,22 +5,23 @@
 A one-page scrolling portfolio for Akbar Lucky Basuki, built on Google **Material Design 3 Expressive**
 (spring physics motion tokens, organic shape vocabulary and shape-morphing controls, emphasized
 Google Sans Flex typography, and filled tonal colour roles — hand-written CSS tokens, no component
-library). The palette is **Egyptian Blue, Stone Blue and Scarlet Red** (commit `5588f39`); the
-earlier Evangelion Unit-01 violet/lime palette has been retired. The UI/UX is inspired by
+library). The palette is **Morning Butter × Maritime Navy × Berry Pulse** (aligned with `deck/DESIGN.md`), with Light mode as the default and Dark mode via toggle; the earlier Egyptian Blue / Scarlet Red and Evangelion Unit-01 palettes have been retired. The UI/UX is inspired by
 https://rei.my.id/ — floating pill navigation, editorial section headings, filled tonal cards (no
 outlines), vector SVG accessories, sticker-style hero portrait, and a large colored contact container.
 
 ## World Statement
 
 The data analyst's job is not to add noise, but to turn complex telemetry into clear, unambiguous
-decisions. The interface is a calm, legible Material surface system: deep blue-black surfaces, a
-blue primary that carries structure and navigation, a scarlet accent that carries focus and status,
-and a coral warm accent for the "open" moments. Material's tonal surfaces and elevation do the
-framing, so the story reads first — no atmosphere layer, no glow.
+decisions. The interface is a calm, sunlit Material surface system: warm Morning Butter surfaces
+(`#FDFBF0` → `#DDD4AA` in Light, `#090E1B` → `#1C253F` in Dark), a Maritime Navy primary (`#1D3557`
+/ `#B4C5FF`) that carries structure and navigation, and a Berry Pulse accent (`#B51D4F` / `#FFB4A7`)
+that carries focus and status. Material's tonal surfaces and elevation do the framing, so the story
+reads first — no atmosphere layer, no glow.
 
-The three accents (blue, scarlet, coral) cycle across decorative elements — card accessories,
-avatar backgrounds, project art areas, sticker accents. Scarlet and coral are both warm, so the
-cycle is deliberately uneven: scarlet is the focal accent, coral is secondary.
+The three accent slots (`primary`, `tertiary`, `eva-orange`) cycle across decorative elements — card
+accessories, avatar backgrounds, project art areas, sticker accents. Under the strict deck palette,
+`tertiary` and `eva-orange` both resolve to Berry Pulse so the entire site adheres strictly to the
+three-color Morning Butter × Maritime Navy × Berry Pulse system.
 
 ## Platform / Delivery
 
@@ -43,54 +44,51 @@ showing project proof-of-work, closing with capabilities and a call to action.
 
 ## Palette
 
-Colour strategy: **M3 tonal roles** — blue primary and secondary for identity and navigation,
-scarlet tertiary for focal status and data, coral (`eva-orange`) for warm accents. Light and dark
-are both first-class; the theme toggles and persists via a `color-scheme` cookie. All literals live
-in `src/styles/tokens.css` — dark under `:root`, light under `html[data-theme='light']`, as
-comma-separated R, G, B triplets (do not convert them to hex).
+Colour strategy: **M3 tonal roles** — Maritime Navy (`primary`) for identity and navigation, and
+Berry Pulse (`tertiary` and `eva-orange`) for focal status, data highlights, and warm accents, set on
+Morning Butter surfaces (`#FDFBF0` → `#DDD4AA`). Light is the default (`:root`), and Dark (`#090E1B`)
+toggles and persists via a `color-scheme` cookie (`html[data-theme='dark']`). All literals live in
+`src/styles/tokens.css` as comma-separated R, G, B triplets (do not convert them to hex).
 
-**Token names are legacy.** `tertiary` and `eva-orange` keep their names from the EVA-01 build; their
-values are now scarlet and coral. Renaming them is a future cleanup, not a requirement.
+**Token names are legacy.** `tertiary` and `eva-orange` keep their names from the earlier build;
+both now map to Berry Pulse (`#b51d4f` light / `#ffb4a7` dark). Renaming them is a future cleanup,
+not a requirement.
 
 ### Roles and values
 
-| Role | Dark | Light |
+| Role | Light (Default) | Dark |
 | --- | --- | --- |
-| `background` / `surface` | `#0d1321` | `#f8faff` |
-| `surface-container-lowest` | `#080d18` | `#ffffff` |
-| `surface-container-low` | `#131b2d` | `#f1f5fc` |
-| `surface-container` | `#182236` | `#eaf0f9` |
-| `surface-container-high` | `#222e46` | `#e1e9f5` |
-| `surface-container-highest` | `#2c3a56` | `#d7e1f0` |
-| `on-surface` | `#e4eaf6` | `#121a2b` |
-| `on-surface-variant` | `#b7c4d8` | `#44536b` |
-| `outline` | `#7d8fa8` | `#6c7c94` |
-| `primary` / `on-primary` | `#8cb4ff` / `#00286b` | `#1034a6` / `#ffffff` |
-| `primary-container` / `on-primary-container` | `#163a8c` / `#dce7ff` | `#dae4ff` / `#08216e` |
-| `secondary` | `#9fb7d3` | `#4a6482` |
-| `tertiary` / `on-tertiary` | `#ff6b57` / `#4f0800` | `#c82314` / `#ffffff` |
-| `tertiary-soft` | `#ff8a78` | `#b81e10` |
-| `tertiary-container` / `on-tertiary-container` | `#8f1b10` / `#ffdad4` | `#ffdad4` / `#690900` |
-| `eva-orange` / `on-eva-orange` | `#ff7a63` / `#4c0a00` | `#c82314` / `#ffffff` |
-| `eva-orange-container` / `on-eva-orange-container` | `#7a1e16` / `#ffdad4` | `#ffd8d1` / `#640a00` |
-| `error` | `#ffb4ab` | `#ba1a1a` |
-
-**Light mode:** `tertiary` and `eva-orange` are the same value (`#c82314`), so in light theme the
-scarlet and coral accents are indistinguishable. See *Open decisions* below.
+| `background` / `surface` | `#fdfbf0` | `#090e1b` |
+| `surface-container-lowest` | `#ffffff` | `#000000` |
+| `surface-container-low` | `#f6f1d8` | `#0d1323` |
+| `surface-container` | `#efe9ca` | `#12192d` |
+| `surface-container-high` | `#e6dfba` | `#171f36` |
+| `surface-container-highest` | `#ddd4aa` | `#1c253f` |
+| `on-surface` | `#111e33` | `#dfe4ff` |
+| `on-surface-variant` | `#43556f` | `#a2aacb` |
+| `outline` | `#687890` | `#6c7493` |
+| `outline-variant` | `#9ea8b8` | `#3f4763` |
+| `primary` / `on-primary` | `#1d3557` / `#fdfbf0` | `#b4c5ff` / `#022978` |
+| `primary-container` / `on-primary-container` | `#dce6f2` / `#0e203b` | `#244290` / `#dbe1ff` |
+| `secondary` / `secondary-container` | `#43556f` / `#e2e9f2` | `#a2aacb` / `#363b4d` |
+| `tertiary` / `on-tertiary` | `#b51d4f` / `#ffffff` | `#ffb4a7` / `#611108` |
+| `tertiary-soft` | `#b51d4f` | `#ffb4a7` |
+| `tertiary-container` / `on-tertiary-container` | `#ffdce8` / `#660a29` | `#80281c` / `#ffdad4` |
+| `eva-orange` / `on-eva-orange` | `#b51d4f` / `#ffffff` | `#ffb4a7` / `#611108` |
+| `eva-orange-container` / `on-eva-orange-container` | `#ffdce8` / `#660a29` | `#80281c` / `#ffdad4` |
+| `error` | `#ba1a1a` | `#ffb4ab` |
 
 ### Accent usage
 
 | Accent | Used for |
 | --- | --- |
-| Primary (blue) | Focal status and identity: active pill item, mobile dock active item and label, brand `B`, primary CTA, orbit sticker, current-role badge, status dot, focus ring, copy-success state |
-| Tertiary (scarlet) | Warm punctuation: brand `.`, identity sticker, ongoing-role avatar, heading dots |
-| Coral (`eva-orange`) | Warm accents: code sticker, education avatar accent, socials hover, Projects/Experience art, skill-card accent |
+| Primary (Maritime Navy) | Focal status and identity: active pill item, mobile dock active item and label, brand `B`, primary CTA, orbit sticker, current-role badge, status dot, focus ring, copy-success state |
+| Tertiary / `eva-orange` (Berry Pulse) | High-signal focus & punctuation: brand `.`, identity sticker, ongoing-role avatar, heading dots, "Data Storyteller" hero accent, code sticker, socials hover, Projects/Experience art, skill-card accent |
 
 ### Text on accents
 
-Dark mode: body and role text on surfaces uses `on-surface` or `tertiary-soft` (`#ff8a78`), both
-at full opacity. Accent colours are not dimmed for text — an earlier build used lime at 45–70 %
-opacity, which the scarlet palette does not survive (see *Contrast*).
+Body and role text on surfaces uses `on-surface` or `tertiary-soft` (`#b51d4f` light / `#ffb4a7` dark),
+both at full opacity. Accent colours are not dimmed for text (see *Contrast*).
 
 Inside `primary-container` cards (the current Experience role, the first Education card, the contact
 block), text is `on-surface` or `on-primary-container` at full opacity. Accent colours are not used
@@ -146,7 +144,7 @@ Every element rendering a date, metric, percentage, or tech tag carries `class="
   is filled tonal shapes. Exceptions: the keyboard focus ring (accessibility) and the
   surface-coloured gap halo around stickers and timeline avatars, which separates overlapping
   elements rather than drawing an edge. The Experience disclosure chevron is a Material Symbols icon.
-- **No atmosphere layer.** No grid, orbs, particles, noise, or cursor spotlight.
+- **Subtle ASCII halftone dither backdrop (`src/components/AsciiTexture.astro`)**: pure-vector SVG pattern layers (Base in `outline-variant`, Mid in `primary`, Berry Sparks in `tertiary`) masked toward corners and outer gutters behind all content (`z-index: 0`), giving flat Morning Butter / deep navy surfaces tactile depth without interfering with copy legibility. No grid, orbs, particles, raster noise, or cursor spotlight.
 - **Accessory cycle:** decorative SVG accessories cycle acc-0 (scarlet) → acc-1 (blue) → acc-2
   (coral) across cards.
 

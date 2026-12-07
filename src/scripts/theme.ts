@@ -2,8 +2,8 @@ const COOKIE = 'color-scheme'
 const MAX_AGE = 60 * 60 * 24 * 365
 
 // Keeps the toggle's icon and label in step with the theme. Runs on load as well as
-// on click, because the pre-paint script may have flipped the page to light before
-// this module ran — the markup still ships the dark-mode icon.
+// on click, because the pre-paint script may have flipped the page to dark before
+// this module ran — the markup ships the light-mode default (dark-mode toggle icon).
 function renderToggle(theme: 'dark' | 'light') {
   const btn = document.querySelector<HTMLButtonElement>('.theme-toggle')
   if (!btn) return

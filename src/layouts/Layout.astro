@@ -7,6 +7,7 @@ import '../styles/navbar.css'
 import '../styles/m3-expressive.css'
 import Navbar from '../components/Navbar.astro'
 import Footer from '../components/Footer.astro'
+import AsciiTexture from '../components/AsciiTexture.astro'
 import { UI, LOCALES, localePath, type Locale } from '../i18n'
 
 interface Props { lang: Locale }
@@ -17,15 +18,15 @@ const ogLocaleAlt = lang === 'id' ? 'en_US' : 'id_ID'
 const canonicalUrl = Astro.site ? new URL(localePath(lang), Astro.site).href : undefined
 ---
 <!doctype html>
-<html lang={ui.htmlLang} data-theme="dark">
+<html lang={ui.htmlLang} data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{ui.title}</title>
     <meta name="description" content={ui.description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="theme-color" content="#0d1321" media="(prefers-color-scheme: dark)" />
-    <meta name="theme-color" content="#f8faff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#fdfbf0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#090e1b" media="(prefers-color-scheme: dark)" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={ui.title} />
     <meta property="og:description" content={ui.description} />
@@ -51,7 +52,7 @@ const canonicalUrl = Astro.site ? new URL(localePath(lang), Astro.site).href : u
       (function () {
         try {
           var m = document.cookie.match(/(?:^|;\s*)color-scheme=(dark|light)/);
-          var t = m ? m[1] : 'dark';
+          var t = m ? m[1] : 'light';
           document.documentElement.dataset.theme = t;
           document.documentElement.style.colorScheme = t;
         } catch (e) {}
@@ -60,6 +61,7 @@ const canonicalUrl = Astro.site ? new URL(localePath(lang), Astro.site).href : u
   </head>
   <body>
     <div class="app">
+      <AsciiTexture />
       <a href="#hero" class="skip-link">{ui.skipLink}</a>
       <Navbar lang={lang} />
       <main class="main"><slot /></main>

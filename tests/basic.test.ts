@@ -30,7 +30,7 @@ describe.each(PAGES)('one-page sections ($lang)', ({ lang, page }) => {
     expect(html).toContain(`<html lang="${lang}"`)
     expect(html).toContain('Business Analyst')
     expect(html).toContain(UI[lang].hero.status.replace(/&/g, '&amp;'))
-    expect(html).toContain('data-theme="dark"')
+    expect(html).toContain('data-theme="light"')
     expect(html).not.toContain('v-application')
     expect(html).not.toContain('v-icon')
   })
