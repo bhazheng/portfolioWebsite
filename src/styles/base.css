@@ -107,7 +107,8 @@ html[data-theme='dark'] .ascii-layer-sparks { opacity: 0.24; }
 .skill-list .skill-name { font-size: 14px; }
 
 /* Experience: role row wraps so the Current badge never squeezes the title; team line sits under it */
-.exp-role-row { flex-wrap: wrap; row-gap: 6px; }
+.exp-head-text { min-width: 0; }
+.exp-employer { margin: 4px 0 0; font-size: 14px; line-height: 1.4; }
 .exp-team {
   margin-top: 4px;
   font-size: 14px;
@@ -174,7 +175,6 @@ html[data-theme='dark'] .ascii-layer-sparks { opacity: 0.24; }
 
 /* Contrast (WCAG 1.4.3): accent text is never dimmed. In light theme the dark scarlet `tertiary`
    at 70% would measure ~3:1 on the surface; at full opacity it is 5.4:1 on the background. */
-html[data-theme='light'] .exp-role-row h4,
 html[data-theme='light'] .edu-program,
 html[data-theme='light'] .heading-dot { opacity: 1; }
 /* Metric values sit on the darker tonal tile, where plain `tertiary` is only 4.6:1; the
@@ -191,7 +191,6 @@ html[data-theme='light'] .metric-tile .metric-value {
 .brand-mark { padding-block: 5px; }
 
 /* Nothing smaller than 12px. */
-.current-badge,
 .project-category,
 .project-number,
 .rei-footer,
@@ -291,8 +290,6 @@ html[data-theme='light'] .metric-tile .metric-value {
   .exp-head-text h3 { font-size: 16px; }
   .exp-period { font-size: 12px; margin-top: 2px; }
   .employment-type { padding: 3px 8px; }
-  .exp-role-row { margin-top: 10px; }
-  .exp-role-row h4 { font-size: 15px; }
   .exp-team { margin-top: 2px; font-size: 13px; }
   .experience-bullets { margin-top: 8px; padding-left: 0; }
   .experience-bullets li { margin-bottom: 6px; font-size: 14px; line-height: 1.55; padding-left: 14px; }
@@ -401,8 +398,15 @@ html[data-theme='light'] .metric-tile .metric-value {
 }
 
 @media (max-width: 767px) {
-  .eyebrow { margin-bottom: 6px; }
+  .rei-section .eyebrow { display: none; }
   .status-chip { margin-top: 14px; padding: 7px 12px; }
+}
+
+@media (max-width: 480px) {
+  .hero-section { row-gap: 14px; }
+  .hero-art { width: 52%; }
+  .experience-timeline::before, .exp-rail { display: none; }
+  .exp-entry { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* Thin scroll-progress bar inside the desktop pill nav (value set by nav.ts). */

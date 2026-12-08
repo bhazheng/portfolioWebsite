@@ -594,15 +594,10 @@ section[id] {
   background: rgb(var(--v-theme-primary-container));
 }
 .exp-entry.current .exp-card .exp-head-text h3,
-.exp-entry.current .exp-card .exp-role-row h4,
 .exp-entry.current .exp-card .exp-period,
 .exp-entry.current .exp-card .experience-bullets li,
 .exp-entry.current .exp-card .metric-label {
   color: rgb(var(--v-theme-on-surface));
-}
-.exp-entry.current .exp-card .exp-role-row h4 {
-  color: rgb(var(--v-theme-on-surface));
-  opacity: 1;
 }
 .exp-entry.current .exp-card .metric-tile {
   background: rgba(0,0,0,0.14);
@@ -665,31 +660,6 @@ section[id] {
   flex-shrink: 0;
   position: relative;
   z-index: 1;
-}
-
-.exp-role-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 16px;
-  position: relative;
-  z-index: 1;
-}
-.exp-role-row h4 {
-  font-size: 16px;
-  font-weight: 550;
-  color: rgb(var(--v-theme-tertiary));
-  opacity: 0.7;
-}
-.current-badge {
-  background: rgb(var(--v-theme-primary));
-  color: rgb(var(--v-theme-on-primary));
-  border-radius: 20px;
-  padding: 4px 12px;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.5px;
-  text-transform: uppercase;
 }
 
 .experience-bullets {

@@ -49,7 +49,8 @@ const ui = UI[lang]
 
             <div class="exp-card-head">
               <div class="exp-head-text">
-                <h3>{entry.organization}</h3>
+                <h3>{entry.role}</h3>
+                <p class="exp-employer">{entry.organization}</p>
                 <div class="exp-period font-mono">
                   {entry.period} · {entry.location}
                 </div>
@@ -57,20 +58,16 @@ const ui = UI[lang]
               <span class="employment-type font-mono">{entry.type}</span>
             </div>
 
-            <div class="exp-role-row">
-              <h4>{entry.role}</h4>
-              {entry.current && <span class="current-badge font-mono">{ui.experience.current}</span>}
-            </div>
             {entry.team && <p class="exp-team">{entry.team}</p>}
 
-            <div class="experience-metrics">
+            {entry.metrics.length > 0 && <div class="experience-metrics">
               {entry.metrics.map((metric) => (
                 <div class="metric-tile">
                   <div class="metric-value font-mono">{metric.value}</div>
                   <div class="metric-label">{metric.label}</div>
                 </div>
               ))}
-            </div>
+            </div>}
 
             <ul class="experience-bullets">
               <li>{entry.bullets[0]}</li>

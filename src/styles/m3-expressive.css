@@ -69,7 +69,6 @@ html {
 
 /* Expressive accent text: full-opacity `tertiary-soft` (#b51d4f light, #ffb4a7 dark) for data/role text; `primary-container` cards keep `on-surface` untouched. */
 .hero-intro,
-.exp-entry:not(.current) .exp-role-row h4,
 .edu-entry:not(:first-child) .edu-program,
 .exp-entry:not(.current) .metric-tile .metric-value,
 .edu-entry:not(:first-child) .edu-thesis .thesis-icon {

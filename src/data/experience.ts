@@ -27,36 +27,28 @@ export const EXPERIENCE: Record<Locale, ExperienceEntry[]> = {
       current: true,
       type: 'Full-time',
       bullets: [
-        'Collect, clean, and analyze daily Facilities and Maintenance (FNM) and External Relation data using Microsoft Excel and Google Sheets to support operational efficiency analysis.',
-        'Design, develop, and maintain an interactive "Operating Document Request" dashboard in Looker Studio and Power BI, enabling stakeholders to monitor the status of 8,000+ documents and identify process bottlenecks.',
-        'Collaborate with IT project managers to document business processes in the Business Requirements Document (BRD) and translate them into prototypes for the digital transformation of FNM business processes.'
+        'Build and maintain an operations dashboard in Looker Studio and Power BI for Facilities and Maintenance (FnM) and External Relations to track 8,000+ documents and spot bottlenecks.',
+        'Clean and analyze facilities and maintenance data in Excel and Google Sheets. For External Relations, analyze parking permit data and present it in weekly and monthly reporting decks.',
+        'Work with IT project managers to document business requirements and turn facilities and maintenance workflows into prototypes.'
       ],
-      metrics: [
-        { value: '8,000+ Docs', label: 'Tracked in Dashboard' },
-        { value: 'FNM & Ext. Relation', label: 'Ops Coverage' },
-        { value: 'Looker & Power BI', label: 'BI Stack' }
-      ],
+      metrics: [{ value: '8,000+', label: 'Documents tracked' }],
       tech: ['Looker Studio', 'Power BI', 'Google Sheets', 'Excel Analytics', 'BRD & Prototyping']
     },
     {
       id: 'ojk',
       role: 'Business Analyst Intern',
       team: 'Dept. of Regulation and Capital Market Development (DPPM)',
-      organization: 'Otoritas Jasa Keuangan (OJK) — DPPM',
+      organization: 'Otoritas Jasa Keuangan (OJK)',
       period: 'Nov 2025 — May 2026',
       location: 'Central Jakarta, ID',
       current: false,
       type: 'Internship',
       bullets: [
-        'Supported the drafting of the OJK Regulation (RPOJK) on Digital Assets (digital stocks) by benchmarking existing and proposed capital market regulations against global regulatory frameworks, international standards, and market trends to support policy formulation, regulatory compliance, and alignment with best practices.',
-        'Supported the review and revision of the Capital Market Activities regulation through cross-agency comparative analysis, evaluating compliance and policy alignment between proposed regional financing guidelines and existing capital market frameworks, and standardizing reporting exemption guidelines.',
-        'Prepared minutes of meetings, summarized key discussion points, and followed up on outstanding matters.'
+        'Helped draft OJK’s proposed digital asset regulation by comparing capital-market rules with international standards.',
+        'Helped review capital-market rules by comparing proposed regional financing guidelines with existing requirements and reviewing reporting exemptions.',
+        'Recorded meeting decisions and followed up on outstanding items.'
       ],
-      metrics: [
-        { value: 'RPOJK Digital Asset', label: 'Policy Impact' },
-        { value: 'Global Benchmarking', label: 'Compliance Focus' },
-        { value: 'Cross-Agency Study', label: 'Research Scope' }
-      ],
+      metrics: [],
       tech: ['Regulatory Benchmarking', 'Capital Market Regulation', 'Compliance Analysis', 'Policy Alignment']
     },
     {
@@ -68,15 +60,11 @@ export const EXPERIENCE: Record<Locale, ExperienceEntry[]> = {
       current: false,
       type: 'Academic',
       bullets: [
-        'Translated complex programming and database concepts into clear learning materials for 270+ students.',
-        'Facilitated workshops on data modeling and logical system design, mentoring students in building Entity Relationship Diagrams (ERDs) and writing SQL queries to extract, structure, and analyze data.',
-        "Evaluated students' problem-solving and logical thinking and provided constructive feedback."
+        'Created programming and database learning materials for 270+ students.',
+        'Led workshops on data modeling and guided students through entity relationship diagrams and SQL queries.',
+        'Assessed students’ problem-solving and gave feedback.'
       ],
-      metrics: [
-        { value: '270+ Scholars', label: 'Students Mentored' },
-        { value: 'SQL & Database', label: 'Domain Scope' },
-        { value: '4 Semesters', label: 'Workshop Cohort' }
-      ],
+      metrics: [{ value: '270+', label: 'Students reached' }],
       tech: ['Advanced SQL', 'Data Modeling', 'ERD Architecture', 'Technical Mentoring']
     }
   ],
@@ -91,36 +79,28 @@ export const EXPERIENCE: Record<Locale, ExperienceEntry[]> = {
       current: true,
       type: 'Penuh waktu',
       bullets: [
-        'Mengumpulkan, membersihkan, dan menganalisis data harian Fasilitas dan Pemeliharaan (FNM) serta Hubungan Eksternal menggunakan Microsoft Excel dan Google Sheets untuk mendukung analisis efisiensi operasional.',
-        'Merancang, mengembangkan, dan memelihara dashboard interaktif "Operating Document Request" di Looker Studio dan Power BI, sehingga pemangku kepentingan dapat memantau status 8.000+ dokumen dan mengidentifikasi hambatan proses.',
-        'Berkolaborasi dengan project manager IT untuk mendokumentasikan proses bisnis dalam Business Requirements Document (BRD) dan menerjemahkannya menjadi prototipe untuk transformasi digital proses bisnis FNM.'
+        'Mengembangkan dan mengelola dashboard operasional di Looker Studio dan Power BI untuk tim Fasilitas dan Pemeliharaan (FnM) serta Hubungan Eksternal agar mereka dapat memantau 8.000+ dokumen dan menemukan hambatan proses.',
+        'Membersihkan dan menganalisis data fasilitas dan pemeliharaan di Excel dan Google Sheets. Untuk Hubungan Eksternal, menganalisis data izin parkir dan menyajikannya dalam slide laporan mingguan dan bulanan.',
+        'Bekerja sama dengan manajer proyek TI untuk mendokumentasikan kebutuhan bisnis dan membuat prototipe alur kerja fasilitas dan pemeliharaan.'
       ],
-      metrics: [
-        { value: '8.000+ Dokumen', label: 'Dipantau di Dashboard' },
-        { value: 'FNM & Hub. Eksternal', label: 'Cakupan Operasional' },
-        { value: 'Looker & Power BI', label: 'Stack BI' }
-      ],
+      metrics: [{ value: '8.000+', label: 'Dokumen dipantau' }],
       tech: ['Looker Studio', 'Power BI', 'Google Sheets', 'Analitik Excel', 'BRD & Prototyping']
     },
     {
       id: 'ojk',
       role: 'Business Analyst Intern',
       team: 'Departemen Pengaturan dan Pengembangan Pasar Modal (DPPM)',
-      organization: 'Otoritas Jasa Keuangan (OJK) — DPPM',
+      organization: 'Otoritas Jasa Keuangan (OJK)',
       period: 'Nov 2025 — Mei 2026',
       location: 'Jakarta Pusat, ID',
       current: false,
       type: 'Magang',
       bullets: [
-        'Mendukung penyusunan Rancangan Peraturan OJK (RPOJK) tentang Aset Digital (saham digital) dengan membandingkan regulasi pasar modal yang ada dan yang diusulkan terhadap kerangka regulasi global, standar internasional, dan tren pasar untuk mendukung perumusan kebijakan, kepatuhan regulasi, dan keselarasan dengan praktik terbaik.',
-        'Mendukung review dan revisi regulasi Kegiatan Pasar Modal melalui analisis perbandingan lintas lembaga, mengevaluasi kepatuhan dan keselarasan kebijakan antara usulan pedoman pembiayaan daerah dan kerangka pasar modal yang ada, serta menstandarkan pedoman pengecualian pelaporan.',
-        'Menyusun notulen rapat, merangkum poin-poin diskusi utama, dan menindaklanjuti hal-hal yang belum selesai.'
+        'Membantu menyusun Rancangan Peraturan OJK tentang Aset Digital dengan membandingkan aturan pasar modal dengan standar internasional.',
+        'Membantu meninjau aturan pasar modal dengan membandingkan usulan pedoman pembiayaan daerah dengan ketentuan yang berlaku dan menelaah pengecualian pelaporan.',
+        'Mencatat hasil rapat dan menindaklanjuti hal-hal yang belum selesai.'
       ],
-      metrics: [
-        { value: 'RPOJK Aset Digital', label: 'Dampak Kebijakan' },
-        { value: 'Benchmarking Global', label: 'Fokus Kepatuhan' },
-        { value: 'Studi Lintas Lembaga', label: 'Lingkup Riset' }
-      ],
+      metrics: [],
       tech: ['Benchmarking Regulasi', 'Regulasi Pasar Modal', 'Analisis Kepatuhan', 'Keselarasan Kebijakan']
     },
     {
@@ -132,15 +112,11 @@ export const EXPERIENCE: Record<Locale, ExperienceEntry[]> = {
       current: false,
       type: 'Akademik',
       bullets: [
-        'Menerjemahkan konsep pemrograman dan basis data yang kompleks menjadi materi belajar yang jelas bagi 270+ mahasiswa.',
-        'Memfasilitasi workshop pemodelan data dan desain sistem logis, membimbing mahasiswa membuat Entity Relationship Diagram (ERD) dan menulis query SQL untuk mengambil, menstruktur, dan menganalisis data.',
-        'Menilai kemampuan pemecahan masalah dan berpikir logis mahasiswa serta memberikan umpan balik yang konstruktif.'
+        'Menyusun materi pemrograman dan basis data untuk 270+ mahasiswa.',
+        'Memfasilitasi lokakarya pemodelan data dan membimbing mahasiswa membuat diagram relasi entitas serta menulis kueri SQL.',
+        'Menilai kemampuan pemecahan masalah mahasiswa dan memberikan umpan balik.'
       ],
-      metrics: [
-        { value: '270+ Mahasiswa', label: 'Mahasiswa Dibimbing' },
-        { value: 'SQL & Basis Data', label: 'Lingkup Domain' },
-        { value: '4 Semester', label: 'Kohort Workshop' }
-      ],
+      metrics: [{ value: '270+', label: 'Mahasiswa penerima materi' }],
       tech: ['SQL Lanjutan', 'Pemodelan Data', 'Arsitektur ERD', 'Mentoring Teknis']
     }
   ]

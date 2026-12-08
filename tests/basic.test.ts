@@ -28,7 +28,9 @@ describe.each(PAGES)('one-page sections ($lang)', ({ lang, page }) => {
       expect(html).toContain(`id="${id}"`)
     }
     expect(html).toContain(`<html lang="${lang}"`)
-    expect(html).toContain('Business Analyst')
+    const headline = html.match(/<h1\b[^>]*>(.*?)<\/h1>/s)?.[1]
+    expect(headline).toContain('Data Analytics')
+    expect(headline).toContain('Machine Learning')
     expect(html).toContain(UI[lang].hero.status.replace(/&/g, '&amp;'))
     expect(html).toContain('data-theme="light"')
     expect(html).not.toContain('v-application')

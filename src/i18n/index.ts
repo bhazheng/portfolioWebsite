@@ -37,7 +37,7 @@ export interface UiStrings {
     projectsCta: string
     portraitAlt: string
   }
-  experience: { heading: string; subtitle: string; stamp: string; current: string; more: string; less: string }
+  experience: { heading: string; subtitle: string; stamp: string; more: string; less: string }
   education: { heading: string; subtitle: string }
   projects: {
     heading: string
@@ -59,14 +59,15 @@ export interface UiStrings {
 /** Public Google Drive copy of the CV (view or download). */
 export const CV_URL = 'https://drive.google.com/file/d/175hnUPSlgz3KgXQ4bfhhujAA4wTawXff/view?usp=sharing'
 
-const TITLE ='Akbar Lucky Basuki — Business Analyst & Data Storyteller'
+export const HERO_HEADLINE = ['Data Analytics', 'Machine Learning'] as const
+const TITLE = `Akbar Lucky Basuki — ${HERO_HEADLINE.join(' & ')}`
 
 export const UI: Record<Locale, UiStrings> = {
   en: {
     htmlLang: 'en',
     title: TITLE,
     description:
-      'Portfolio of Akbar Lucky Basuki — Business Analyst & Data Storyteller. Information Systems graduate focused on dashboards, regulatory and compliance analysis, SQL, Python, and machine learning.',
+      'Akbar Lucky Basuki builds operations dashboards and analyzes data. Explore his work in business intelligence, regulatory research, and machine learning.',
     skipLink: 'Skip to content',
     nav: {
       hero: 'Home',
@@ -85,34 +86,33 @@ export const UI: Record<Locale, UiStrings> = {
       languageLabel: 'Language'
     },
     hero: {
-      intro: "Hello, I'm Akbar",
+      intro: "Hello, I'm Lucky",
       paragraph:
-        'An Information Systems graduate from Universitas Brawijaya. I turn data into dashboards in Power BI and Looker Studio, support regulatory and compliance analysis at OJK, and build SQL, Python, and machine learning solutions that guide decisions leaders act on.',
-      emailCta: 'Contact me',
+        'I build dashboards that help operations teams spot bottlenecks. At Pesta Pora Abadi, my dashboard tracks 8,000+ documents. I previously supported regulatory research at OJK.',
+      emailCta: 'Email me',
       moreContact: 'More contact options',
       copyEmail: 'Copy email',
       emailCopied: 'Email copied',
       cvCta: 'View CV',
       newTab: 'opens in a new tab',
-      status: 'Open to IT Assurance & Data Analytics roles',
+      status: 'Open to data analytics, data science, and machine learning roles',
       projectsCta: 'Explore projects',
       portraitAlt: 'Akbar Lucky Basuki'
     },
     experience: {
       heading: 'Experience',
       subtitle: 'My work in analytics, compliance research, and academic mentoring.',
-      stamp: 'Security & software, data-driven.',
-      current: 'Current',
+      stamp: 'Operations dashboards and regulatory research',
       more: 'Show {n} more',
       less: 'Show less'
     },
     education: {
       heading: 'Education',
-      subtitle: 'Academic foundations and certifications that shaped my analytical practice.'
+      subtitle: 'Information Systems at Universitas Brawijaya and machine learning at Bangkit Academy.'
     },
     projects: {
       heading: 'Projects',
-      subtitle: 'Some of my work in analytics, machine learning, and web development.',
+      subtitle: 'Case studies in product analytics, machine learning, and web development.',
       openCaseStudy: 'Open case study',
       close: 'Close dialog',
       problem: 'Problem',
@@ -124,16 +124,16 @@ export const UI: Record<Locale, UiStrings> = {
     },
     skills: {
       heading: 'Skills',
-      subtitle: 'The capabilities I use to turn raw data into decisions leaders act on.'
+      subtitle: 'Dashboards, data analysis, and regulatory research.'
     },
     contact: {
       copy: 'Copy',
       copied: 'Copied',
       whatsappHint: 'Chat directly',
       cvHint: 'Google Drive',
-      heading: 'Have something in mind?',
+      heading: 'Let’s talk',
       subtitle:
-        "A project, a challenge, or just a hello. I'm open for data analytics and IT assurance roles (audit, governance, risk & compliance), BI work, and research."
+        'I’m open to roles in data analytics, data science, and machine learning.'
     },
     footer: { rights: 'All rights reserved.' }
   },
@@ -141,7 +141,7 @@ export const UI: Record<Locale, UiStrings> = {
     htmlLang: 'id',
     title: TITLE,
     description:
-      'Portofolio Akbar Lucky Basuki — Business Analyst & Data Storyteller. Lulusan Sistem Informasi yang berfokus pada dashboard, analisis regulasi dan kepatuhan, SQL, Python, dan machine learning.',
+      'Akbar Lucky Basuki membuat dashboard dan menganalisis data operasional. Lihat karyanya di bidang business intelligence, riset regulasi, dan machine learning.',
     skipLink: 'Langsung ke konten',
     nav: {
       hero: 'Beranda',
@@ -160,34 +160,33 @@ export const UI: Record<Locale, UiStrings> = {
       languageLabel: 'Bahasa'
     },
     hero: {
-      intro: 'Halo, saya Akbar',
+      intro: 'Halo, saya Lucky',
       paragraph:
-        'Lulusan Sistem Informasi Universitas Brawijaya. Saya mengubah data menjadi dashboard di Power BI dan Looker Studio, mendukung analisis regulasi dan kepatuhan di OJK, serta membangun solusi SQL, Python, dan machine learning yang membantu para pemimpin mengambil keputusan.',
-      emailCta: 'Hubungi saya',
+        'Saya membuat dashboard untuk membantu tim operasional menemukan hambatan. Di Pesta Pora Abadi, dashboard saya memantau 8.000+ dokumen. Sebelumnya, saya membantu riset regulasi di OJK.',
+      emailCta: 'Kirim email',
       moreContact: 'Opsi kontak lainnya',
       copyEmail: 'Salin email',
       emailCopied: 'Email tersalin',
       cvCta: 'Lihat CV',
       newTab: 'terbuka di tab baru',
-      status: 'Terbuka untuk peran IT Assurance & Data Analytics',
+      status: 'Terbuka untuk peran di bidang analitik data, sains data, dan machine learning',
       projectsCta: 'Lihat proyek',
       portraitAlt: 'Akbar Lucky Basuki'
     },
     experience: {
       heading: 'Pengalaman',
       subtitle: 'Perjalanan saya di bidang analitik, riset kepatuhan, dan mentoring akademik.',
-      stamp: 'Keamanan & perangkat lunak, berbasis data.',
-      current: 'Saat ini',
+      stamp: 'Dashboard operasional dan riset regulasi',
       more: 'Tampilkan {n} lagi',
       less: 'Tampilkan lebih sedikit'
     },
     education: {
       heading: 'Pendidikan',
-      subtitle: 'Fondasi akademik dan sertifikasi yang membentuk cara saya menganalisis.'
+      subtitle: 'Sistem Informasi di Universitas Brawijaya dan machine learning di Bangkit Academy.'
     },
     projects: {
       heading: 'Proyek',
-      subtitle: 'Sebagian karya saya di bidang analitik, machine learning, dan pengembangan web.',
+      subtitle: 'Studi kasus analitik produk, machine learning, dan pengembangan web.',
       openCaseStudy: 'Buka studi kasus',
       close: 'Tutup dialog',
       problem: 'Masalah',
@@ -195,20 +194,20 @@ export const UI: Record<Locale, UiStrings> = {
       outcome: 'Hasil',
       viewGithub: 'Lihat di GitHub',
       visitWebsite: 'Kunjungi situs',
-      readPaper: 'Baca jurnal'
+      readPaper: 'Baca artikel'
     },
     skills: {
       heading: 'Keahlian',
-      subtitle: 'Kemampuan yang saya gunakan untuk mengubah data mentah menjadi keputusan yang ditindaklanjuti para pemimpin.'
+      subtitle: 'Dashboard, analisis data, dan riset regulasi.'
     },
     contact: {
       copy: 'Salin',
       copied: 'Tersalin',
       whatsappHint: 'Chat langsung',
       cvHint: 'Google Drive',
-      heading: 'Punya sesuatu di benak?',
+      heading: 'Mari berdiskusi',
       subtitle:
-        'Sebuah proyek, tantangan, atau sekadar menyapa. Saya terbuka untuk peran data analytics dan IT assurance (audit, governance, risk & compliance), pekerjaan BI, dan riset.'
+        'Saya terbuka untuk peran di bidang analitik data, sains data, dan machine learning.'
     },
     footer: { rights: 'Hak cipta dilindungi.' }
   }

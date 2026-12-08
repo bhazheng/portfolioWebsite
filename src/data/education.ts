@@ -28,13 +28,13 @@ export const EDUCATION: Record<Locale, EducationEntry[]> = {
       period: 'Aug 2020 — Jan 2025',
       location: 'Malang, ID',
       credential: 'GPA 3.77 / 4.00',
-      description: 'Coursework in Business Process Modeling, Information Systems Analysis and Design, Strategic IS Planning, Enterprise Architecture, IS Project Management, Quantitative & Qualitative Analysis, and Data Visualization.',
+      description: 'Selected coursework in business process modeling, information systems analysis and design, and data visualization.',
       thesis: 'Thesis: "Sentiment Analysis of Ajaib Kripto App Reviews Using IndoBERT and Root Cause Analysis."',
       thesisLink: 'https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/view/14709',
       notes: [
         { icon: 'i-material-symbols:groups', text: 'Staff of Creative Division and Master of Ceremony, Bima Sakti 3.0 (Jul 2022 — Dec 2022).' }
       ],
-      tech: ['Business Process', 'Systems Analysis', 'Enterprise Arch']
+      tech: ['Business Process', 'Systems Analysis', 'Enterprise Architecture']
     },
     {
       id: 'bangkit',
@@ -59,14 +59,14 @@ export const EDUCATION: Record<Locale, EducationEntry[]> = {
       period: 'Agu 2020 — Jan 2025',
       location: 'Malang, ID',
       credential: 'IPK 3,77 / 4,00',
-      description: 'Mata kuliah: Pemodelan Proses Bisnis, Analisis dan Desain Sistem Informasi, Perencanaan Strategis SI, Arsitektur Enterprise, Manajemen Proyek SI, Analisis Kuantitatif & Kualitatif, dan Visualisasi Data.',
+      description: 'Mata kuliah pilihan: pemodelan proses bisnis, analisis dan desain sistem informasi, serta visualisasi data.',
       // Official thesis title is quoted as it appears on the CV (English); not re-translated.
       thesis: 'Skripsi: "Sentiment Analysis of Ajaib Kripto App Reviews Using IndoBERT and Root Cause Analysis."',
       thesisLink: 'https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/view/14709',
       notes: [
         { icon: 'i-material-symbols:groups', text: 'Staf Divisi Kreatif dan Master of Ceremony, Bima Sakti 3.0 (Jul 2022 — Des 2022).' }
       ],
-      tech: ['Proses Bisnis', 'Analisis Sistem', 'Arsitektur Enterprise']
+      tech: ['Proses Bisnis', 'Analisis Sistem', 'Arsitektur Perusahaan']
     },
     {
       id: 'bangkit',
