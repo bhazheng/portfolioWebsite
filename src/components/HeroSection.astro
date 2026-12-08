@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets'
 import portrait from '../assets/profile.jpeg'
-import { UI, CV_URL, HERO_HEADLINE, type Locale } from '../i18n'
+import { UI, CV_URL, HERO_HEADLINE, OWNER_NAME, type Locale } from '../i18n'
 
 interface Props { lang: Locale }
 const { lang } = Astro.props
@@ -11,7 +11,10 @@ const ui = UI[lang]
   <div class="hero-copy">
     <div class="hero-intro" data-reveal data-reveal-delay="0">
       <span class="hero-intro-line"></span>
-      {ui.hero.intro}
+      <span>
+        {ui.hero.intro}{' '}
+        <strong class="hero-name">{OWNER_NAME.first}{' '}<span class="text-primary">{OWNER_NAME.nickname}</span>{' '}{OWNER_NAME.last}</strong>
+      </span>
     </div>
 
     <h1 class="hero-headline" data-reveal data-reveal-delay="150">

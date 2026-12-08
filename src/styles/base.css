@@ -5,6 +5,8 @@
 
 .app { background: rgb(var(--v-theme-background)); color: rgb(var(--v-theme-on-background)); display: flex; min-height: 100dvh; flex-direction: column; position: relative; isolation: isolate; }
 .main { flex: 1 0 auto; max-width: 100%; position: relative; z-index: 1; }
+
+.hero-name { font-size: 1.2em; font-weight: 700; }
 .site-header, .rei-footer { position: relative; z-index: 1; }
 
 /* ── ASCII halftone dither backdrop (from deck/DESIGN.md) ─────────────────── */

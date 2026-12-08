@@ -60,7 +60,8 @@ export interface UiStrings {
 export const CV_URL = 'https://drive.google.com/file/d/175hnUPSlgz3KgXQ4bfhhujAA4wTawXff/view?usp=sharing'
 
 export const HERO_HEADLINE = ['Data Analytics', 'Machine Learning'] as const
-const TITLE = `Akbar Lucky Basuki — ${HERO_HEADLINE.join(' & ')}`
+export const OWNER_NAME = { first: 'Akbar', nickname: 'Lucky', last: 'Basuki' } as const
+const TITLE = `${OWNER_NAME.first} ${OWNER_NAME.nickname} ${OWNER_NAME.last} — ${HERO_HEADLINE.join(' & ')}`
 
 export const UI: Record<Locale, UiStrings> = {
   en: {
@@ -86,7 +87,7 @@ export const UI: Record<Locale, UiStrings> = {
       languageLabel: 'Language'
     },
     hero: {
-      intro: "Hello, I'm Lucky",
+      intro: "Hello, I'm",
       paragraph:
         'I build dashboards that help operations teams spot bottlenecks. At Pesta Pora Abadi, my dashboard tracks 8,000+ documents. I previously supported regulatory research at OJK.',
       emailCta: 'Email me',
@@ -160,7 +161,7 @@ export const UI: Record<Locale, UiStrings> = {
       languageLabel: 'Bahasa'
     },
     hero: {
-      intro: 'Halo, saya Lucky',
+      intro: 'Halo, saya',
       paragraph:
         'Saya membuat dashboard untuk membantu tim operasional menemukan hambatan. Di Pesta Pora Abadi, dashboard saya memantau 8.000+ dokumen. Sebelumnya, saya membantu riset regulasi di OJK.',
       emailCta: 'Kirim email',
