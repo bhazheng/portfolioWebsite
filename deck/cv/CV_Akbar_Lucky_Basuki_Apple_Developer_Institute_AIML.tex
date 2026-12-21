@@ -1,0 +1,107 @@
+﻿\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[sfdefault,lining]{carlito}
+\usepackage[a4paper,margin=16mm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.1pt}
+\pagestyle{empty}
+\raggedright
+\hypersetup{pdftitle={Akbar Lucky Basuki - AIML Application CV},pdfauthor={Akbar Lucky Basuki},pdfsubject={Apple Developer Institute for AIML application}}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{7pt}%
+  {\centering\bfseries\fontsize{11}{13}\selectfont #1\par}\nopagebreak
+  \vspace{3pt}{\color{black}\hrule height .4pt}\vspace{2pt}\nopagebreak
+}
+\newcommand{\cventry}[2]{%
+  \par\addvspace{2.4pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\newcommand{\cvdetail}[2]{%
+  \noindent#1\hfill#2\par\nopagebreak
+}
+\newcommand{\cvteam}[1]{%
+  {\itshape\fontsize{9.6}{10.8}\selectfont #1\par}\nopagebreak
+}
+\newcommand{\cvproject}[2]{%
+  \par\addvspace{2.4pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\setlist[itemize]{leftmargin=11pt,labelsep=5pt,topsep=.85pt,itemsep=.65pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+
+\begin{document}
+\color{black}\fontsize{10.3}{12.65}\selectfont
+
+{\centering\bfseries\fontsize{23}{27}\selectfont Akbar Lucky Basuki\par}\vspace{3pt}
+{\centering\fontsize{9.5}{12}\selectfont
+Malang, East Java, Indonesia\enspace\textbullet\enspace
+\href{tel:+628999655808}{+62 899 9655 808}\enspace\textbullet\enspace
+\href{mailto:akbarlucky@protonmail.com}{akbarlucky@protonmail.com}\par
+\href{https://www.linkedin.com/in/akbarlucky}{linkedin.com/in/akbarlucky}\enspace\textbullet\enspace
+\href{https://github.com/bhazheng}{github.com/bhazheng}\par}\vspace{1pt}
+
+\cvsection{Professional Summary}
+Information Systems graduate with experience building operational dashboards and applying machine learning to Indonesian app reviews and wayang images. Interested in using practical research to test AI/ML ideas and build tools people can use in everyday life.
+
+\cvsection{Education and Training}
+\cventry{Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{Bachelor of Information Systems, Faculty of Computer Science \textperiodcentered{} GPA 3.77/4.00}{Aug 2020 -- Dec 2024}
+\cventry{Bangkit Academy 2023}{Feb -- Jul 2023}
+Machine Learning Cohort (900 hours) \textperiodcentered{} Final score 88.39/100\par
+\cventry{Machine Learning Zoomcamp (DataTalks.Club)}{Nov 2025 -- Feb 2026}
+Applied machine learning engineering training\par
+\textbf{Certification:} TensorFlow Developer Certificate (2023)\par
+
+\cvsection{Work Experience}
+\cventry{PT Pesta Pora Abadi}{Malang, Indonesia}
+\cvdetail{Strategic Business Analytic Officer}{Jun 2026 -- Present}
+\begin{itemize}
+  \item Build and maintain Power BI and Looker Studio dashboards that track 8,000+ operational documents and help teams identify bottlenecks.
+  \item Document business requirements and prototype Facilities and Maintenance workflows with IT project managers.
+\end{itemize}
+\cventry{Otoritas Jasa Keuangan (OJK)}{Central Jakarta, Indonesia}
+\cvdetail{Business Analyst Intern, Capital Market Regulation and Development}{Nov 2025 -- May 2026}
+\begin{itemize}
+  \item Compared Indonesian capital market rules with international frameworks to inform OJK's draft Digital Assets regulation. Reviewed regional financing guidelines and reporting exemptions.
+\end{itemize}
+\cventry{Faculty of Computer Science, Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{Laboratory Teaching Assistant}{Sep 2021 -- Jul 2023}
+\begin{itemize}
+  \item Taught programming and databases across four semesters. Created materials for 270+ students and led workshops on SQL, ER diagrams, and logical system design.
+\end{itemize}
+
+\cvsection{Selected Projects}
+\cvproject{IndoBERT Sentiment Analysis of Ajaib Kripto Reviews}{Thesis, 2024 \textperiodcentered{}
+\href{https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/download/14709/6555}{\underline{Paper}} \textperiodcentered{}
+\href{https://github.com/bhazheng/thesis-project}{\underline{Code}}}
+\begin{itemize}
+  \item Compared 18 fine-tuning configurations using 2,394 pseudo-labeled reviews. The selected setup averaged 81.6\% validation agreement with VADER pseudo-labels (macro-F1 0.793).
+  \item Clustered 421 negative reviews into four complaint themes to propose service improvements.
+\end{itemize}
+\cvproject{Semar Vision: Wayang Recognition for Android}{Bangkit Capstone, 2023 \textperiodcentered{}
+\href{https://github.com/bhazheng/Semar_Machine_Learning/blob/main/Wayang_Characterv2.ipynb}{\underline{Notebook}}}
+\begin{itemize}
+  \item Co-led an Android app for wayang recognition, an encyclopedia, and event listings. Fine-tuned InceptionV3 and documented preprocessing and prediction outputs for the team.
+  \item The original 316-image test split yielded 91\% accuracy before deduplication. A later audit found 145 redundant files (9.5\%). Cross-split leakage remains unverified.
+\end{itemize}
+\cvproject{Soundwave: Spotify Listening Analytics}{Personal Project, 2026 \textperiodcentered{}
+\href{https://spotify-dashboard-svelte.bhazheng.workers.dev/}{\underline{Demo}} \textperiodcentered{}
+\href{https://github.com/bhazheng/spotify-dashboard}{\underline{Code}}}
+\begin{itemize}
+  \item Built a dashboard from 128,466 Spotify plays to explore listening patterns. Used paginated Cloudflare D1 reads to include older plays in the analyses.
+\end{itemize}
+
+\cvsection{Skills}
+\textbf{Programming and data:} Python, SQL, pandas, Cloudflare D1, Power BI, Looker Studio\par
+\textbf{Machine learning:} TensorFlow, Keras, IndoBERT, NLP, computer vision, model evaluation\par
+\textbf{Languages:} Indonesian (native), English (TOEFL ITP 510)\par
+
+\end{document}

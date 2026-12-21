@@ -1,0 +1,102 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{helvet}
+\usepackage[a4paper,margin=16mm,top=15mm,bottom=15mm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+
+
+
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.45pt}
+\pagestyle{empty}
+\raggedright
+\hypersetup{pdftitle={Akbar Lucky Basuki - CV},pdfauthor={Akbar Lucky Basuki},pdfsubject={Business Analytics and Applied AI}}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{9pt}%
+  {\color[HTML]{153E73}\bfseries\fontsize{12}{13}\selectfont #1\par}\nopagebreak
+  \vspace{2.65pt}{\color[HTML]{91A8BE}\hrule height .4pt}\vspace{1.35pt}\nopagebreak
+}
+\newcommand{\cventry}[2]{%
+  \par\addvspace{4pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\newcommand{\cvdetail}[2]{%
+  \noindent#1\hfill#2\par\nopagebreak
+}
+\newcommand{\cvteam}[1]{%
+  {\itshape\fontsize{10}{11.7}\selectfont #1\par}\nopagebreak
+}
+\newcommand{\cvproject}[2]{%
+  \par\addvspace{4pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\setlist[itemize]{leftmargin=11pt,labelsep=5pt,topsep=.5pt,itemsep=1.6pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+
+\begin{document}
+\color{black}\fontsize{10.5}{13.2}\selectfont
+
+{\centering\bfseries\fontsize{22}{25}\selectfont Akbar Lucky Basuki\par}\vspace{3pt}
+{\centering\fontsize{9.5}{12}\selectfont Malang, East Java, Indonesia\enspace\textbullet\enspace \href{tel:+628999655808}{+62 899 9655 808}\enspace\textbullet\enspace \href{mailto:akbarlucky@protonmail.com}{akbarlucky@protonmail.com}\enspace\textbullet\enspace \href{https://www.linkedin.com/in/akbarlucky}{linkedin.com/in/akbarlucky}\par}\vspace{3pt}
+
+\cvsection{Professional Summary}
+Business analyst with a degree in Information Systems and experience in operations and financial regulation. I build dashboards that help teams prioritize requests. I also co-led an Android app project and published research on customer complaints using natural language processing.\par
+\cvsection{Education}
+\cventry{Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{Bachelor's degree in Information Systems (S.Kom.) \quad \textbf{GPA 3.77/4.00}}{Aug 2020 -- Jan 2025}
+\begin{itemize}
+  \item Helped plan Bima Sakti 3.0 with the Creative Division and served as master of ceremonies (2022).
+\end{itemize}
+\cventry{Bangkit Academy 2023 (Google, GoTo, Traveloka)}{Indonesia}
+\cvdetail{Machine Learning Cohort, Final score 88.39/100}{Feb -- Jul 2023}
+\begin{itemize}
+  \item Completed 900 hours of machine learning training and a capstone using Python, SQL, and TensorFlow.
+\end{itemize}
+\textbf{Certification:} TensorFlow Developer Certificate (2023)\par
+
+
+\cvsection{Work Experience}
+\cventry{PT. Pesta Pora Abadi}{Malang, East Java, Indonesia}
+\cvdetail{\textbf{Strategic Business Analytic Officer}}{Jun 2026 -- Present}
+\cvteam{Project Management -- External Relation \& Facilities Maintenance}
+\begin{itemize}
+  \item Build Power BI and Looker Studio dashboards that help \textbf{30+ employees} across two departments track \textbf{8,000+ operational documents} and decide which requests need follow-up.
+  \item Gather business requirements and prototype maintenance workflows with IT project managers.
+  \item Analyze parking permit data and present weekly and monthly trends to External Relations.
+\end{itemize}
+\cventry{Otoritas Jasa Keuangan (OJK)}{Central Jakarta, Indonesia}
+\cvdetail{\textbf{Business Analyst Intern}}{Nov 2025 -- May 2026}
+\begin{itemize}
+  \item Compared Indonesian capital market rules with international standards to inform OJK's draft regulation on digital assets.
+  \item Reviewed regional financing guidelines and reporting exemptions and tracked follow-up actions.
+\end{itemize}
+\cventry{Faculty of Computer Science, Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{\textbf{Laboratory Teaching Assistant}}{Sep 2021 -- Jul 2023}
+\begin{itemize}
+  \item Created materials for \textbf{270+ students} and led workshops on SQL and database design over four semesters.
+\end{itemize}
+
+\cvsection{Selected Projects}
+\cvproject{Semar -- Project Co-Lead and Machine Learning Engineer}{Bangkit capstone \textperiodcentered{} 2023 \textperiodcentered{} \href{https://github.com/bhazheng/Semar_Machine_Learning/blob/main/Wayang_Characterv2.ipynb}{\underline{Notebook}}}
+\begin{itemize}
+  \item Co-led a team of machine learning, Android and cloud developers building an app that identifies wayang characters from photos. Gathered user requirements and defined the project scope.
+  \item Fine-tuned an image classifier in TensorFlow, built a Streamlit testing tool and documented model inputs and outputs for the developers integrating it into the app.
+\end{itemize}
+\cvproject{Ajaib Kripto -- Customer Feedback Analysis}{J-PTIIK \textperiodcentered{} Apr 2025 \textperiodcentered{} \href{https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/download/14709/6555}{\underline{Paper}}}
+\begin{itemize}
+  \item Processed \textbf{20,000+ app reviews} for an IndoBERT sentiment study. Grouped 421 negative reviews into four themes covering transactions, app performance, crypto trading and customer service.
+  \item Used recurring complaints to recommend simpler account verification and fixes for failed transactions.
+\end{itemize}
+
+\cvsection{Skills and Languages}
+\textbf{Analytics} \quad SQL, Python, pandas, Excel, Google Sheets, Power BI, Looker Studio, PowerPoint\par
+\textbf{Business analysis} \quad Requirements gathering, process modeling, root cause analysis, prototyping\par
+\textbf{Languages} \quad Indonesian (native), English (TOEFL ITP 510)\par
+\end{document}

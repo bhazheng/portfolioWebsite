@@ -1,0 +1,103 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[sfdefault,lining]{carlito}
+\usepackage[a4paper,margin=15.5mm,top=11.5mm,bottom=11.5mm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.1pt}
+\pagestyle{empty}
+\raggedright
+\hypersetup{pdftitle={Akbar Lucky Basuki - MIS and Power BI Developer CV},pdfauthor={Akbar Lucky Basuki},pdfsubject={MIS, Power BI, SQL, Data Modeling, ETL Pipelines, Python, and Financial Sector Analytics}}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{4pt}%
+  {\centering\bfseries\fontsize{10.5}{12.5}\selectfont #1\par}\nopagebreak
+  \vspace{2.1pt}{\color{black}\hrule height .4pt}\vspace{1.1pt}\nopagebreak
+}
+\newcommand{\cventry}[2]{%
+  \par\addvspace{1.6pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\newcommand{\cvdetail}[2]{%
+  \noindent#1\hfill#2\par\nopagebreak
+}
+\newcommand{\cvteam}[1]{%
+  {\itshape\fontsize{9.6}{10.8}\selectfont #1\par}\nopagebreak
+}
+\newcommand{\cvproject}[2]{%
+  \par\addvspace{1.6pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\setlist[itemize]{leftmargin=11pt,labelsep=5pt,topsep=.35pt,itemsep=.55pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+
+\begin{document}
+\color{black}\fontsize{9.8}{11.1}\selectfont
+
+{\centering\bfseries\fontsize{21}{24}\selectfont Akbar Lucky Basuki\par}\vspace{2.5pt}
+{\centering\fontsize{9.1}{11.2}\selectfont Malang, East Java, Indonesia (Open to relocate to Jakarta)\enspace\textbullet\enspace \mbox{\href{tel:+628999655808}{+62 899 9655 808}}\par}
+{\centering\fontsize{9.1}{11.2}\selectfont \href{mailto:akbarlucky@protonmail.com}{akbarlucky@protonmail.com}\enspace\textbullet\enspace \href{https://www.linkedin.com/in/akbarlucky}{linkedin.com/in/akbarlucky}\enspace\textbullet\enspace \href{https://github.com/bhazheng}{github.com/bhazheng}\par}\vspace{2pt}
+
+\cvsection{Professional Summary}
+Information Systems graduate (GPA 3.77/4.00) and analytics officer specializing in Power BI dashboards, SQL data modeling, data pipelines, and MIS reporting, with financial-sector regulatory experience at OJK. Combines Python, statistical analysis, and AI-assisted workflows to validate data accuracy and communicate insights to non-technical stakeholders.\par
+
+\cvsection{Work Experience}
+\cventry{PT. Pesta Pora Abadi}{Malang, East Java, Indonesia}
+\cvdetail{\textbf{Strategic Business Analytic Officer}}{Jun 2026 -- Present}
+\cvteam{Project Management -- External Relation \& Facilities Maintenance}
+\begin{itemize}
+  \item Design, build, and maintain an interactive Power BI and Looker Studio dashboard tracking 8,000+ operating documents to support operational and managerial monitoring and surface workflow bottlenecks.
+  \item Collect, clean, validate, and analyze daily Facilities \& Maintenance and External Relation data in Excel and Google Sheets to ensure reporting accuracy and deliver weekly and monthly stakeholder decks.
+  \item Collaborate across business units and IT project managers to author Business Requirements Documents (BRDs), maintain technical/operational documentation, and prototype improved maintenance workflows.
+\end{itemize}
+\cventry{Otoritas Jasa Keuangan (OJK)}{Central Jakarta, Indonesia}
+\cvdetail{\textbf{Business Analyst Intern}}{Nov 2025 -- May 2026}
+\cvteam{Department of Regulation and Capital Market Development (DPPM)}
+\begin{itemize}
+  \item Supported regulatory drafting and review in Indonesia's financial services regulator by benchmarking capital market rules against international standards and cross-agency financing guidelines.
+  \item Standardized reporting exemption documentation, prepared PowerPoint management briefings, recorded meeting decisions, and followed up on action items across teams.
+\end{itemize}
+\cventry{Faculty of Computer Science, Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{\textbf{Laboratory Teaching Assistant}}{Sep 2021 -- Jul 2023}
+\begin{itemize}
+  \item Developed technical materials for 270+ students; led hands-on workshops on SQL querying, joins, aggregations, relational data modeling (ERD), and logical system design, and evaluated student solutions.
+\end{itemize}
+
+\cvsection{BI, Data Pipeline \& Analytics Projects}
+\cvproject{Soundwave -- End-to-End Analytics Pipeline \& Interactive Dashboard}{Personal Project \textperiodcentered{} 2026 \textperiodcentered{} \href{https://spotify-dashboard-svelte.bhazheng.workers.dev/}{\underline{Demo}} \textperiodcentered{} \href{https://github.com/bhazheng/spotify-dashboard}{\underline{Code}}}
+\begin{itemize}
+  \item Built an automated ETL and reporting pipeline integrating historical exports and live Spotify API data across 128,466 records into Cloudflare D1 (SQLite/SQL) with R2 caching; resolved a 25,000-row cap via 10,000-row paginated SQL reads.
+  \item Delivered 9 interactive charts and 5 statistical analyses (trend divergence, Z-scores, skip-risk estimation, and decay modeling) to turn raw playback logs into clear visual insights.
+\end{itemize}
+\cvproject{Sentiment Analysis \& Diagnostic Root Cause Analysis -- Ajaib Kripto}{Thesis \textperiodcentered{} J-PTIIK 2025 \textperiodcentered{} \href{https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/download/14709/6555}{\underline{Paper}} \textperiodcentered{} \href{https://github.com/bhazheng/thesis-project}{\underline{Code}}}
+\begin{itemize}
+  \item Processed 20,000+ app reviews in Python (pandas, IndoBERT, scikit-learn) and conducted diagnostic Root Cause Analysis across 4 complaint themes, presenting clear visual recommendations to stakeholders.
+\end{itemize}
+\cvproject{Semar -- Applied AI Classifier \& Data Quality Audit}{Bangkit Capstone \textperiodcentered{} 2023 \textperiodcentered{} \href{https://github.com/bhazheng/Semar_Machine_Learning/blob/main/Wayang_Characterv2.ipynb}{\underline{Notebook}}}
+\begin{itemize}
+  \item Documented input/output specs for mobile and cloud teams and performed a byte-hash QA audit detecting 145 duplicate files (9.5\%) to safeguard evaluation integrity before trusting model metrics.
+\end{itemize}
+
+\cvsection{Education \& Certifications}
+\cventry{Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{Bachelor of Information Systems, Faculty of Computer Science \textperiodcentered{} GPA 3.77/4.00}{Aug 2020 -- Jan 2025}
+\begin{itemize}
+  \item Coursework: data visualization, quantitative \& qualitative analysis, business process modeling, and systems design.
+\end{itemize}
+\cventry{Bangkit Academy 2023 (Google, GoTo, Traveloka)}{Indonesia}
+\cvdetail{Machine Learning Cohort (900 hours) \textperiodcentered{} Score 88.39/100 \textperiodcentered{} \textbf{TensorFlow Developer Certificate}}{Feb 2023 -- Jul 2023}
+
+\cvsection{Skills}
+\textbf{BI, MIS \& Visualization:} Power BI, Looker Studio, Tableau, Microsoft Excel, Google Sheets, PowerPoint, KPI dashboards, stakeholder reporting\par
+\textbf{SQL, Data Modeling \& ETL:} SQL (queries, joins, aggregations), relational data modeling (ERD), IBM Db2, Cloudflare D1 (SQLite), API data integration, ETL pipelines\par
+\textbf{Python, Statistics \& AI:} Python, pandas, scikit-learn, TensorFlow, IndoBERT, descriptive \& diagnostic analytics, statistical analysis, root cause analysis (RCA)\par
+\textbf{Documentation \& Governance:} Technical \& operational documentation, BRDs, data QA/validation, OJK financial regulation familiarity, Git\par
+\textbf{Languages:} Indonesian (native), English (TOEFL ITP 510)\par
+
+\end{document}

@@ -275,7 +275,9 @@ When adding a section, update `NAV_SECTIONS`, the `SECTION_ORDER` array in the s
 
 ### Manual QA checklist
 
-Load `pnpm preview` at `http://localhost:4321/` and confirm:
+Run `pnpm preview` and open `http://localhost:4321/` in Orca’s embedded browser. Use the `orca-cli` skill and its browser reference for browser interactions, responsive checks, screenshots, and console inspection.
+
+Confirm:
 
 - Six sections in order; portrait renders in the blob frame; stickers float.
 - Nav click scrolls and the pill highlight follows; below 960 px the dock collapses to one icon while scrolling and re-expands 500 ms after it stops.

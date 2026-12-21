@@ -1,0 +1,108 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[sfdefault,lining]{carlito}
+\usepackage[a4paper,margin=15.5mm,top=11.5mm,bottom=11.5mm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.1pt}
+\pagestyle{empty}
+\raggedright
+\hypersetup{pdftitle={Akbar Lucky Basuki - Data Scientist CV},pdfauthor={Akbar Lucky Basuki},pdfsubject={Data Science, SQL, Python, Dataset Curation, and Applied AI}}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{4pt}%
+  {\centering\bfseries\fontsize{10.5}{12.5}\selectfont #1\par}\nopagebreak
+  \vspace{2.1pt}{\color{black}\hrule height .4pt}\vspace{1.1pt}\nopagebreak
+}
+\newcommand{\cventry}[2]{%
+  \par\addvspace{1.6pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\newcommand{\cvdetail}[2]{%
+  \noindent#1\hfill#2\par\nopagebreak
+}
+\newcommand{\cvteam}[1]{%
+  {\itshape\fontsize{9.6}{10.8}\selectfont #1\par}\nopagebreak
+}
+\newcommand{\cvproject}[2]{%
+  \par\addvspace{1.6pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\setlist[itemize]{leftmargin=11pt,labelsep=5pt,topsep=.35pt,itemsep=.55pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+
+\begin{document}
+\color{black}\fontsize{9.8}{11.1}\selectfont
+
+{\centering\bfseries\fontsize{21}{24}\selectfont Akbar Lucky Basuki\par}\vspace{2.5pt}
+{\centering\fontsize{9.1}{11.2}\selectfont Malang, East Java, Indonesia (Open to relocate to Jakarta)\enspace\textbullet\enspace \mbox{\href{tel:+628999655808}{+62 899 9655 808}}\par}
+{\centering\fontsize{9.1}{11.2}\selectfont \href{mailto:akbarlucky@protonmail.com}{akbarlucky@protonmail.com}\enspace\textbullet\enspace \href{https://www.linkedin.com/in/akbarlucky}{linkedin.com/in/akbarlucky}\enspace\textbullet\enspace \href{https://github.com/bhazheng}{github.com/bhazheng}\par}\vspace{2pt}
+
+\cvsection{Professional Summary}
+Information Systems graduate and operational analyst focused on applied data science and machine learning. Hands-on with SQL, Python, and statistical analysis for dataset curation, data-quality auditing, model evaluation, and translating operational business questions into clear metrics and evidence-based AI benchmarks.\par
+
+\cvsection{Work Experience}
+\cventry{PT. Pesta Pora Abadi}{Malang, East Java, Indonesia}
+\cvdetail{\textbf{Strategic Business Analytic Officer}}{Jun 2026 -- Present}
+\cvteam{Project Management -- External Relation \& Facilities Maintenance}
+\begin{itemize}
+  \item Clean and analyze daily Facilities \& Maintenance and External Relation data in Excel and Google Sheets to assess operational efficiency and deliver weekly and monthly reporting decks.
+  \item Build and maintain the Operating Document Request dashboard in Looker Studio and Power BI, connecting business questions to tracking metrics across 8,000+ operational documents to surface bottlenecks.
+  \item Partner with IT project managers to document business requirements (BRDs) and prototype maintenance workflows.
+\end{itemize}
+\cventry{Otoritas Jasa Keuangan (OJK)}{Central Jakarta, Indonesia}
+\cvdetail{\textbf{Business Analyst Intern}}{Nov 2025 -- May 2026}
+\cvteam{Department of Regulation and Capital Market Development (DPPM)}
+\begin{itemize}
+  \item Benchmarked capital market regulations against international frameworks and market trends to support drafting OJK's proposed Digital Assets regulation.
+  \item Compared regional financing guidelines and helped standardize reporting exemption rules during review of the Capital Market Activities regulation.
+\end{itemize}
+\cventry{Faculty of Computer Science, Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{\textbf{Laboratory Teaching Assistant}}{Sep 2021 -- Jul 2023}
+\begin{itemize}
+  \item Developed database and programming materials for 270+ students; led workshops on SQL querying, relational schema design (ERD), and logical system design, and assessed student problem-solving.
+\end{itemize}
+
+\cvsection{Applied AI \& Data Science Projects}
+\cvproject{Sentiment Analysis of Ajaib Kripto App Reviews (IndoBERT) \& RCA}{Thesis \textperiodcentered{} J-PTIIK 2025 \textperiodcentered{} \href{https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/download/14709/6555}{\underline{Paper}} \textperiodcentered{} \href{https://github.com/bhazheng/thesis-project}{\underline{Code}}}
+\begin{itemize}
+  \item Curated 2,394 pseudo-labeled app reviews (cleaning noise, normalizing Indonesian slang, removing stopwords) from 20,000+ scraped reviews, and analyzed label-quality and class-balance effects on validation metrics.
+  \item Benchmarked 18 IndoBERT fine-tuning configurations across 70:30 and 80:20 splits, learning rates, and epochs (5 runs each); selected the best setup at 81.6\% validation agreement, 0.793 Macro-F1, and 0.524 loss.
+  \item Clustered 421 negative reviews (TF-IDF, SVD, K-means, elbow method) and ran Root Cause Analysis to surface 4 actionable product and service complaint themes for stakeholders.
+\end{itemize}
+\cvproject{Semar -- Wayang Image Recognition \& Dataset Integrity Audit}{Bangkit Capstone \textperiodcentered{} 2023 \textperiodcentered{} \href{https://github.com/bhazheng/Semar_Machine_Learning/blob/main/Wayang_Characterv2.ipynb}{\underline{Notebook}}}
+\begin{itemize}
+  \item Fine-tuned a TensorFlow/Keras InceptionV3 classifier across 10 classes (1,523 images), reaching 91\% accuracy and 0.91 Macro-F1 on the original 316-image test split, with class-level error analysis (F1 from 0.63 to 1.00).
+  \item Conducted a retrospective byte-hash dataset audit identifying 118 byte-identical groups and 145 redundant files (9.5\%), documenting cross-split data leakage risk before trusting historical evaluation metrics.
+\end{itemize}
+\cvproject{Soundwave -- Listening Analytics Pipeline \& Behavioral Modeling}{Personal Project \textperiodcentered{} 2026 \textperiodcentered{} \href{https://spotify-dashboard-svelte.bhazheng.workers.dev/}{\underline{Demo}} \textperiodcentered{} \href{https://github.com/bhazheng/spotify-dashboard}{\underline{Code}}}
+\begin{itemize}
+  \item Built an analytics pipeline over 128,466 Spotify plays (5,933 hours) using Cloudflare D1 (SQL), Rust/WASM Workers, and R2 caching; resolved a 25,000-row cap via 10,000-row paginated SQL reads.
+  \item Implemented 5 statistical models (Jensen--Shannon divergence with Z-scores across 41 quarter transitions, PPMI/cosine artist graph filtering $>$35-artist shuffle noise, Markov transitions, Beta-binomial skip risk, and OLS decay).
+\end{itemize}
+
+\cvsection{Education \& Training}
+\cventry{Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{Bachelor of Information Systems, Faculty of Computer Science \textperiodcentered{} GPA 3.77/4.00}{Aug 2020 -- Jan 2025}
+\begin{itemize}
+  \item Coursework: quantitative and qualitative analysis, data visualization, and systems analysis and design.
+\end{itemize}
+\cventry{Bangkit Academy 2023 (Google, GoTo, Traveloka)}{Indonesia}
+\cvdetail{Machine Learning Cohort (900 hours) \textperiodcentered{} Score 88.39/100 \textperiodcentered{} \textbf{TensorFlow Developer Certificate}}{Feb 2023 -- Jul 2023}
+\cventry{Machine Learning Zoomcamp (DataTalks.Club)}{Online}
+\cvdetail{Applied Machine Learning Engineering Training}{Nov 2025 -- Feb 2026}
+
+\cvsection{Skills}
+\textbf{SQL \& Data Systems:} SQL, relational data modeling (ERD), IBM Db2, Cloudflare D1 (SQLite), Excel, Google Sheets\par
+\textbf{Python, ML \& Statistics:} Python, pandas, scikit-learn, TensorFlow, Keras, IndoBERT, NLP, computer vision, statistical analysis\par
+\textbf{Data Quality \& Evaluation:} Dataset curation, duplicate/leakage audits, train/val splits, model benchmarking, error analysis, RCA\par
+\textbf{BI \& Business Translation:} Power BI, Looker Studio, Tableau, Matplotlib, Seaborn, KPI definition, BRDs, regulatory benchmarking\par
+\textbf{Languages:} Indonesian (native), English (TOEFL ITP 510)\par
+
+\end{document}

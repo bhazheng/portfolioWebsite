@@ -1,0 +1,100 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[sfdefault,lining]{carlito}
+\usepackage[a4paper,margin=16mm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.1pt}
+\pagestyle{empty}
+\raggedright
+\hypersetup{pdftitle={Akbar Lucky Basuki - Business Data and Operations CV},pdfauthor={Akbar Lucky Basuki},pdfsubject={Business Data and Operations Associate application for KISI Online Business}}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{7pt}%
+  {\centering\bfseries\fontsize{11}{13}\selectfont #1\par}\nopagebreak
+  \vspace{3pt}{\color{black}\hrule height .4pt}\vspace{2pt}\nopagebreak
+}
+\newcommand{\cventry}[2]{%
+  \par\addvspace{2.4pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\newcommand{\cvdetail}[2]{%
+  \noindent#1\hfill#2\par\nopagebreak
+}
+\newcommand{\cvteam}[1]{%
+  {\itshape\fontsize{9.6}{10.8}\selectfont #1\par}\nopagebreak
+}
+\newcommand{\cvproject}[2]{%
+  \par\addvspace{2.4pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\setlist[itemize]{leftmargin=11pt,labelsep=5pt,topsep=.85pt,itemsep=.65pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+
+\begin{document}
+\color{black}\fontsize{10.3}{12.65}\selectfont
+
+{\centering\bfseries\fontsize{23}{27}\selectfont Akbar Lucky Basuki\par}\vspace{3pt}
+{\centering\fontsize{9.5}{12}\selectfont
+Malang, Indonesia (open to relocating to Jakarta)\enspace\textbullet\enspace
+\href{tel:+628999655808}{+62 899 9655 808}\enspace\textbullet\enspace
+\href{mailto:akbarlucky@protonmail.com}{akbarlucky@protonmail.com}\par
+\href{https://www.linkedin.com/in/akbarlucky}{linkedin.com/in/akbarlucky}\enspace\textbullet\enspace
+\href{https://github.com/bhazheng}{github.com/bhazheng}\par}\vspace{1pt}
+
+\cvsection{Professional Summary}
+Information Systems graduate with experience in capital markets research at OJK and daily performance reporting in Excel, Power BI, and Looker Studio. Analyzed Indonesian investment-app feedback and historical equity market data through research projects. Interested in applying that experience to market and competitor monitoring for an online securities business.
+
+\cvsection{Education}
+\cventry{Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{Bachelor of Information Systems, Faculty of Computer Science \textperiodcentered{} GPA 3.77/4.00}{Aug 2020 -- Dec 2024}
+Coursework included quantitative and qualitative analysis and data visualization.\par
+\cventry{Bangkit Academy 2023}{Feb -- Jul 2023}
+Machine Learning Cohort (900 hours) \textperiodcentered{} Final score 88.39/100\par
+
+\cvsection{Work Experience}
+\cventry{PT Pesta Pora Abadi}{Malang, Indonesia}
+\cvdetail{Strategic Business Analytic Officer}{Jun 2026 -- Present}
+\begin{itemize}
+  \item Clean and analyze daily Facilities and Maintenance and External Relation data in Excel and Google Sheets to identify operational trends and bottlenecks.
+  \item Build and maintain Power BI and Looker Studio dashboards that track 8,000+ operational documents.
+  \item Prepare weekly, monthly, and annual PowerPoint reports for management and internal teams.
+\end{itemize}
+\cventry{Otoritas Jasa Keuangan (OJK)}{Central Jakarta, Indonesia}
+\cvdetail{Business Analyst Intern, Capital Market Regulation and Development}{Nov 2025 -- May 2026}
+\begin{itemize}
+  \item Researched market trends and benchmarked Indonesian capital market rules against international frameworks to support work on OJK's draft Digital Assets regulation.
+  \item Compared regional financing and reporting exemption guidelines. Prepared PowerPoint briefings and summarized meeting follow-ups for internal teams.
+\end{itemize}
+\cventry{Faculty of Computer Science, Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{Laboratory Teaching Assistant}{Sep 2021 -- Jul 2023}
+\begin{itemize}
+  \item Taught programming and databases. Developed materials for 270+ students and led workshops on SQL and relational data modeling.
+\end{itemize}
+
+\cvsection{Selected Research and Analytics Projects}
+\cvproject{Ajaib Kripto App Review Analysis}{Thesis \textperiodcentered{}
+\href{https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/download/14709/6555}{\underline{Published paper}}}
+\begin{itemize}
+  \item Processed 20,000+ user reviews and curated 2,394 for sentiment analysis. Grouped 421 negative reviews into four themes covering transactions, app performance, crypto trading, and service.
+  \item Presented findings and proposed service improvements based on recurring complaints.
+\end{itemize}
+\cvproject{IHSG Market Trend Analysis and Forecasting}{Personal project \textperiodcentered{}
+\href{https://github.com/bhazheng/IHSG-stock-prediction}{\underline{Code}}}
+\begin{itemize}
+  \item Combined historical Jakarta Composite Index (IHSG) data from Yahoo Finance with trading indicators. Compared XGBoost, Prophet, and LSTM forecasts for market direction, daily returns, and volatility.
+\end{itemize}
+
+\cvsection{Skills}
+\textbf{Market research:} Capital markets research, regulatory benchmarking, trend analysis, customer feedback analysis\par
+\textbf{Data analysis:} Excel (PivotTables, XLOOKUP, VLOOKUP), Google Sheets, SQL, Python\par
+\textbf{Dashboards and reporting:} Power BI, Looker Studio, PowerPoint\par
+\textbf{Languages:} Indonesian (native), English (TOEFL ITP 510)\par
+
+\end{document}

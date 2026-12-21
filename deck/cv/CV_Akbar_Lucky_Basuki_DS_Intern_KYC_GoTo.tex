@@ -1,0 +1,101 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[sfdefault,lining]{carlito}
+\usepackage[a4paper,margin=15.5mm,top=11.5mm,bottom=11.5mm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.1pt}
+\pagestyle{empty}
+\raggedright
+\hypersetup{pdftitle={Akbar Lucky Basuki - Data Scientist Intern KYC CV},pdfauthor={Akbar Lucky Basuki},pdfsubject={Deep Learning, Computer Vision, NLP, Model Evaluation, and FinTech Analytics}}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{4pt}%
+  {\centering\bfseries\fontsize{10.5}{12.5}\selectfont #1\par}\nopagebreak
+  \vspace{2.1pt}{\color{black}\hrule height .4pt}\vspace{1.1pt}\nopagebreak
+}
+\newcommand{\cventry}[2]{%
+  \par\addvspace{1.6pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\newcommand{\cvdetail}[2]{%
+  \noindent#1\hfill#2\par\nopagebreak
+}
+\newcommand{\cvteam}[1]{%
+  {\itshape\fontsize{9.6}{10.8}\selectfont #1\par}\nopagebreak
+}
+\newcommand{\cvproject}[2]{%
+  \par\addvspace{1.6pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\setlist[itemize]{leftmargin=11pt,labelsep=5pt,topsep=.35pt,itemsep=.55pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+
+\begin{document}
+\color{black}\fontsize{9.8}{11.1}\selectfont
+
+{\centering\bfseries\fontsize{21}{24}\selectfont Akbar Lucky Basuki\par}\vspace{2.5pt}
+{\centering\fontsize{9.1}{11.2}\selectfont Malang, East Java, Indonesia (Open to relocate to Jakarta)\enspace\textbullet\enspace \mbox{\href{tel:+628999655808}{+62 899 9655 808}}\par}
+{\centering\fontsize{9.1}{11.2}\selectfont \href{mailto:akbarlucky@protonmail.com}{akbarlucky@protonmail.com}\enspace\textbullet\enspace \href{https://www.linkedin.com/in/akbarlucky}{linkedin.com/in/akbarlucky}\enspace\textbullet\enspace \href{https://github.com/bhazheng}{github.com/bhazheng}\par}\vspace{2pt}
+
+\cvsection{Professional Summary}
+Information Systems graduate (GPA 3.77/4.00) and Bangkit Academy (Google, GoTo, Traveloka) Machine Learning alumnus with hands-on experience in computer vision, deep learning NLP, model benchmarking, and technical documentation. Combines applied TensorFlow/Keras and Python modeling with financial regulatory experience at OJK and cross-functional teamwork.\par
+
+\cvsection{Deep Learning, Computer Vision \& NLP Projects}
+\cvproject{Semar -- Wayang Image Recognition (Computer Vision)}{Bangkit Capstone \textperiodcentered{} 2023 \textperiodcentered{} \href{https://github.com/bhazheng/Semar_Machine_Learning/blob/main/Wayang_Characterv2.ipynb}{\underline{Notebook}}}
+\begin{itemize}
+  \item Curated a 10-class image dataset (1,523 images) and fine-tuned a TensorFlow/Keras InceptionV3 CNN (299$\times$299 RGB, dropout, Adam 1e-4, early stopping), reaching 91\% test accuracy and 0.91 Macro-F1 on the original 316-image split.
+  \item Built a Streamlit model tester and authored clear preprocessing and prediction output specifications to hand off the classifier to mobile (Android) and cloud engineering teammates.
+  \item Ran class-level error analysis (F1 from 0.63 to 1.00) and a retrospective byte-hash dataset audit uncovering 118 byte-identical groups and 145 redundant files (9.5\%), documenting cross-split data leakage risk.
+\end{itemize}
+\cvproject{Sentiment Analysis of Ajaib Kripto App Reviews (IndoBERT NLP)}{Thesis \textperiodcentered{} J-PTIIK 2025 \textperiodcentered{} \href{https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/download/14709/6555}{\underline{Paper}} \textperiodcentered{} \href{https://github.com/bhazheng/thesis-project}{\underline{Code}}}
+\begin{itemize}
+  \item Preprocessed 20,000+ Indonesian fintech app reviews and benchmarked 18 IndoBERT transformer fine-tuning configurations across 70:30 and 80:20 splits, learning rates, and epochs (5 runs each), achieving 81.6\% validation agreement, 0.793 Macro-F1, and 0.524 loss.
+  \item Clustered 421 negative reviews (TF-IDF, SVD, K-means) and ran Root Cause Analysis identifying 4 fintech pain points, including account verification (e-KYC) and transaction reliability, with recommendations for stakeholders.
+\end{itemize}
+\cvproject{IHSG Time-Series Forecasting \& Containerized Model Serving}{Personal Project \textperiodcentered{} \href{https://github.com/bhazheng/IHSG-stock-prediction}{\underline{Code}}}
+\begin{itemize}
+  \item Compared deep learning (LSTM) against XGBoost and Prophet on historical market data with engineered indicators, and deployed prediction endpoints via Flask and Docker.
+\end{itemize}
+
+\cvsection{Work Experience}
+\cventry{PT. Pesta Pora Abadi}{Malang, East Java, Indonesia}
+\cvdetail{\textbf{Strategic Business Analytic Officer}}{Jun 2026 -- Present}
+\cvteam{Project Management -- External Relation \& Facilities Maintenance}
+\begin{itemize}
+  \item Partner with IT project managers to translate business requirements into clear Business Requirements Documents (BRDs) and workflow prototypes; build Power BI and Looker Studio dashboards tracking 8,000+ operating documents.
+  \item Clean and analyze daily operational data in Excel and Google Sheets, presenting weekly and monthly stakeholder insights.
+\end{itemize}
+\cventry{Otoritas Jasa Keuangan (OJK)}{Central Jakarta, Indonesia}
+\cvdetail{\textbf{Business Analyst Intern}}{Nov 2025 -- May 2026}
+\cvteam{Department of Regulation and Capital Market Development (DPPM)}
+\begin{itemize}
+  \item Benchmarked capital market and digital asset regulations against international standards to support policy drafting in Indonesia's financial services regulator, authoring structured summaries and briefings.
+\end{itemize}
+\cventry{Faculty of Computer Science, Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{\textbf{Laboratory Teaching Assistant}}{Sep 2021 -- Jul 2023}
+\begin{itemize}
+  \item Authored clear technical materials and mentored 270+ students in SQL, relational data modeling (ERD), and problem-solving.
+\end{itemize}
+
+\cvsection{Education \& ML Training}
+\cventry{Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{Bachelor of Information Systems, Faculty of Computer Science \textperiodcentered{} GPA 3.77/4.00}{Aug 2020 -- Jan 2025}
+\cventry{Bangkit Academy 2023 (Google, GoTo, Traveloka)}{Indonesia}
+\cvdetail{Machine Learning Cohort (900 hours) \textperiodcentered{} Score 88.39/100 \textperiodcentered{} \textbf{TensorFlow Developer Certificate}}{Feb 2023 -- Jul 2023}
+\cventry{Machine Learning Zoomcamp (DataTalks.Club)}{Online}
+\cvdetail{Applied Machine Learning Engineering Training}{Nov 2025 -- Feb 2026}
+
+\cvsection{Skills}
+\textbf{Deep Learning \& Vision/NLP:} TensorFlow, Keras, CNNs (InceptionV3 transfer learning), IndoBERT, LSTM, scikit-learn, XGBoost\par
+\textbf{Evaluation, Data \& Deployment:} Model benchmarking, class-level error analysis, dataset integrity/leakage auditing, Python, SQL, pandas, Streamlit, Flask, Docker, Git\par
+\textbf{Documentation \& Business:} Technical \& model handoff documentation, BRDs, Power BI, Looker Studio, OJK regulation familiarity\par
+\textbf{Languages:} Indonesian (native), English (TOEFL ITP 510)\par
+
+\end{document}

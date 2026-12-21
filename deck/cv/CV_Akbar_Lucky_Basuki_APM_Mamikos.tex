@@ -1,0 +1,102 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[sfdefault,lining]{carlito}
+\usepackage[a4paper,margin=15.5mm,top=11.5mm,bottom=11.5mm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.1pt}
+\pagestyle{empty}
+\raggedright
+\hypersetup{pdftitle={Akbar Lucky Basuki - Associate Product Manager CV},pdfauthor={Akbar Lucky Basuki},pdfsubject={Product Management, Requirements Documentation, Prototyping, User Research, and Data Analytics}}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{4pt}%
+  {\centering\bfseries\fontsize{10.5}{12.5}\selectfont #1\par}\nopagebreak
+  \vspace{2.1pt}{\color{black}\hrule height .4pt}\vspace{1.1pt}\nopagebreak
+}
+\newcommand{\cventry}[2]{%
+  \par\addvspace{1.6pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\newcommand{\cvdetail}[2]{%
+  \noindent#1\hfill#2\par\nopagebreak
+}
+\newcommand{\cvteam}[1]{%
+  {\itshape\fontsize{9.6}{10.8}\selectfont #1\par}\nopagebreak
+}
+\newcommand{\cvproject}[2]{%
+  \par\addvspace{1.6pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\setlist[itemize]{leftmargin=11pt,labelsep=5pt,topsep=.35pt,itemsep=.55pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+
+\begin{document}
+\color{black}\fontsize{9.8}{11.1}\selectfont
+
+{\centering\bfseries\fontsize{21}{24}\selectfont Akbar Lucky Basuki\par}\vspace{2.5pt}
+{\centering\fontsize{9.1}{11.2}\selectfont Malang, East Java, Indonesia (Open to relocate to Jakarta)\enspace\textbullet\enspace \mbox{\href{tel:+628999655808}{+62 899 9655 808}}\par}
+{\centering\fontsize{9.1}{11.2}\selectfont \href{mailto:akbarlucky@protonmail.com}{akbarlucky@protonmail.com}\enspace\textbullet\enspace \href{https://www.linkedin.com/in/akbarlucky}{linkedin.com/in/akbarlucky}\enspace\textbullet\enspace \href{https://github.com/bhazheng}{github.com/bhazheng}\par}\vspace{2pt}
+
+\cvsection{Professional Summary}
+Data-driven Business Analyst and Information Systems graduate (GPA 3.77/4.00) with hands-on experience turning operational bottlenecks and user feedback into Business Requirements Documents (BRDs), workflow prototypes, and measurable improvements. Combines Google Sheets/Excel, Power BI, user research, and rigorous AI verification to partner effectively across business and engineering teams.\par
+
+\cvsection{Work Experience}
+\cventry{PT. Pesta Pora Abadi}{Malang, East Java, Indonesia}
+\cvdetail{\textbf{Strategic Business Analytic Officer}}{Jun 2026 -- Present}
+\cvteam{Project Management -- External Relation \& Facilities Maintenance}
+\begin{itemize}
+  \item Partner with IT project managers and operational stakeholders to gather requirements, author detailed Business Requirements Documents (BRDs), and prototype workflow improvements for Facilities \& Maintenance digital transformation.
+  \item Built and maintain an interactive Looker Studio and Power BI dashboard tracking 8,000+ operating documents to pinpoint operational flow bottlenecks and support data-driven team decisions.
+  \item Clean and analyze daily operational datasets in Google Sheets and Excel, preparing weekly, monthly, and annual PowerPoint decks to align stakeholders on performance trends and priorities.
+\end{itemize}
+\cventry{Otoritas Jasa Keuangan (OJK)}{Central Jakarta, Indonesia}
+\cvdetail{\textbf{Business Analyst Intern}}{Nov 2025 -- May 2026}
+\cvteam{Department of Regulation and Capital Market Development (DPPM)}
+\begin{itemize}
+  \item Conducted competitive and international benchmarking across global capital market frameworks to frame gaps and support drafting OJK's proposed Digital Assets regulation.
+  \item Synthesized cross-agency requirements, prepared stakeholder PowerPoint decks, documented Minutes of Meeting (MoM), and tracked action-item follow-ups across teams.
+\end{itemize}
+\cventry{Faculty of Computer Science, Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{\textbf{Laboratory Teaching Assistant}}{Sep 2021 -- Jul 2023}
+\begin{itemize}
+  \item Authored clear technical materials and guided 270+ students in SQL, relational data modeling (ERD), and logical system design, strengthening structured communication with engineering peers.
+\end{itemize}
+
+\cvsection{Product Discovery, User Research \& Shipped Projects}
+\cvproject{Semar -- Cultural Heritage Mobile App (Project Co-Lead)}{Bangkit Capstone \textperiodcentered{} 2023 \textperiodcentered{} \href{https://github.com/bhazheng/Semar_Machine_Learning/blob/main/Wayang_Characterv2.ipynb}{\underline{Notebook}}}
+\begin{itemize}
+  \item Co-led a cross-functional squad across ML, Android mobile, and cloud tracks: defined product scope, gathered user requirements, documented the product lifecycle, and aligned input/output specs for app integration.
+  \item Performed a retrospective byte-hash audit detecting 145 duplicate files (9.5\%) to verify AI model reliability and surface data leakage risks before trusting evaluation metrics.
+\end{itemize}
+\cvproject{Ajaib Kripto -- User Feedback Research \& Feature Prioritization Study}{Thesis \textperiodcentered{} J-PTIIK 2025 \textperiodcentered{} \href{https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/download/14709/6555}{\underline{Paper}}}
+\begin{itemize}
+  \item Analyzed 20,000+ user reviews using NLP sentiment classification and Root Cause Analysis to frame 4 high-impact user pain points (transactions, app performance, crypto trading, and e-KYC verification) into concrete product recommendations.
+\end{itemize}
+\cvproject{Afa Cokelat -- Bilingual Brand \& B2B Inquiry Web Product}{Client Project \textperiodcentered{} \href{https://afacokelat.com/}{\underline{Live Site}}}
+\begin{itemize}
+  \item Designed and shipped a bilingual (ID/EN) catalog organizing 6 product lines with direct WhatsApp conversion flows for retail shoppers and B2B private-label inquiries.
+\end{itemize}
+
+\cvsection{Education \& Leadership}
+\cventry{Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{Bachelor of Information Systems, Faculty of Computer Science \textperiodcentered{} GPA 3.77/4.00}{Aug 2020 -- Jan 2025}
+\begin{itemize}
+  \item Coursework: Systems Analysis \& Design, Business Process Modeling, IS Project Management, Quantitative Analysis, and Data Visualization. Organization: Creative Division Staff \& MC, Bima Sakti 3.0 (Jul -- Dec 2022).
+\end{itemize}
+\cventry{Bangkit Academy 2023 (Google, GoTo, Traveloka)}{Indonesia}
+\cvdetail{Machine Learning Cohort (900 hours) \textperiodcentered{} Score 88.39/100 \textperiodcentered{} \textbf{TensorFlow Developer Certificate}}{Feb 2023 -- Jul 2023}
+
+\cvsection{Core Skills}
+\textbf{Product \& Discovery:} BRD/PRD \& product documentation, workflow prototyping, problem framing, user feedback research, competitive benchmarking, stakeholder alignment, cross-functional delivery\par
+\textbf{Analytics \& Decisions:} Google Sheets, Microsoft Excel, Power BI, Looker Studio, SQL, KPI tracking, root cause analysis (RCA), PowerPoint storytelling\par
+\textbf{Technical \& AI Fluency:} Python, AI output evaluation \& verification, relational data modeling (ERD), web prototyping, Git\par
+\textbf{Languages:} Indonesian (native), English (TOEFL ITP 510)\par
+
+\end{document}

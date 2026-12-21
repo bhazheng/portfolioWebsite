@@ -1,0 +1,114 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{helvet}
+\usepackage[a4paper,margin=12.7mm,top=10.8mm,bottom=10.8mm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+
+
+
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.45pt}
+\pagestyle{empty}
+\raggedright
+\hypersetup{pdftitle={Akbar Lucky Basuki - CV},pdfauthor={Akbar Lucky Basuki},pdfsubject={Data Analytics, Data Science, and Machine Learning}}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{4pt}%
+  {\centering\bfseries\fontsize{11}{13}\selectfont #1\par}\nopagebreak
+  \vspace{2.65pt}{\color{black}\hrule height .4pt}\vspace{1.35pt}\nopagebreak
+}
+\newcommand{\cventry}[2]{%
+  \par\addvspace{2pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\newcommand{\cvdetail}[2]{%
+  \noindent#1\hfill#2\par\nopagebreak
+}
+\newcommand{\cvteam}[1]{%
+  {\itshape\fontsize{10}{11.7}\selectfont #1\par}\nopagebreak
+}
+\newcommand{\cvproject}[2]{%
+  \par\addvspace{2pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\setlist[itemize]{leftmargin=11pt,labelsep=5pt,topsep=.5pt,itemsep=.8pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+
+\begin{document}
+\color{black}\fontsize{10}{11.85}\selectfont
+
+{\centering\bfseries\fontsize{22}{25}\selectfont Akbar Lucky Basuki\par}\vspace{3pt}
+{\centering\fontsize{9.5}{12}\selectfont Malang, East Java, Indonesia\enspace\textbullet\enspace \href{tel:+628999655808}{+62 899 9655 808}\enspace\textbullet\enspace \href{mailto:akbarlucky@protonmail.com}{akbarlucky@protonmail.com}\enspace\textbullet\enspace \href{https://www.linkedin.com/in/akbarlucky}{linkedin.com/in/akbarlucky}\par}\vspace{3pt}
+
+\cvsection{Professional Summary}
+Information Systems graduate focused on data analytics, data science, and machine learning. Experience with SQL and Python for analysis, Power BI and Looker Studio for reporting, and applied NLP and computer vision projects.\par
+
+\cvsection{Education}
+\cventry{Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{Bachelor of Information Systems, Faculty of Computer Science, GPA 3.77/4.00}{August 2020 -- January 2025}
+\begin{itemize}
+  \item Coursework: data visualization, quantitative and qualitative analysis, and systems analysis and design.
+  \item Creative Division staff and master of ceremonies, Bima Sakti 3.0 (July 2022 -- December 2022).
+\end{itemize}
+\cventry{Bangkit Academy 2023 (Google, GoTo, Traveloka)}{Indonesia}
+\cvdetail{Machine Learning Cohort, Final score 88.39/100}{February 2023 -- July 2023}
+\begin{itemize}
+  \item Completed 900 hours of machine learning training and a capstone using Python, SQL, and TensorFlow.
+\end{itemize}
+\textbf{Certification:} TensorFlow Developer Certificate (2023)\par
+
+\cvsection{Work Experience}
+\cventry{PT. Pesta Pora Abadi}{Malang, East Java, Indonesia}
+\cvdetail{\textbf{Strategic Business Analytic Officer}}{June 2026 -- Present}
+\cvteam{Project Management -- External Relation \& Facilities Maintenance}
+\begin{itemize}
+  \item Analyze daily Facilities and Maintenance and External Relation data in Excel and Google Sheets to assess operational efficiency.
+  \item Build and maintain the Operating Document Request dashboard in Looker Studio and Power BI, enabling teams to track 8,000+ documents and identify bottlenecks.
+  \item Document business requirements and prototype Facilities and Maintenance workflows with IT project managers.
+\end{itemize}
+\cventry{Otoritas Jasa Keuangan (OJK)}{Central Jakarta, Indonesia}
+\cvdetail{\textbf{Business Analyst Intern}}{November 2025 -- May 2026}
+\cvteam{Department of Regulation and Capital Market Development (DPPM)}
+\begin{itemize}
+  \item Benchmarked capital market regulations against international frameworks and market trends to support drafting OJK's proposed Digital Assets regulation.
+  \item Compared regional financing guidelines and helped standardize reporting exemption guidelines during review of the Capital Market Activities regulation.
+\end{itemize}
+\cventry{Faculty of Computer Science, Brawijaya University}{Malang, Indonesia}
+\cvdetail{\textbf{Laboratory Teaching Assistant}}{September 2021 -- July 2023}
+\begin{itemize}
+  \item Developed materials for 270+ students, led workshops on database design and SQL, and assessed student work.
+\end{itemize}
+
+\cvsection{Projects}
+\cvproject{Soundwave -- Spotify Listening Analytics}{Personal project \textperiodcentered{} 2026 \textperiodcentered{} \href{https://spotify-dashboard-svelte.bhazheng.workers.dev/}{\underline{Demo}}}
+\begin{itemize}
+  \item Built a dashboard from 128,466 Spotify plays to compare artist listening patterns across quarters.
+  \item Across 41 quarter-to-quarter comparisons, Q2 2020 showed the largest change in artist mix.
+\end{itemize}
+\cvproject{Sentiment Analysis of Ajaib Kripto App Reviews (IndoBERT) and Root Cause Analysis}{Thesis \textperiodcentered{} 2024 \textperiodcentered{} \href{https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/download/14709/6555}{\underline{Paper}}}
+\begin{itemize}
+  \item Processed 20,000+ app reviews for an IndoBERT sentiment study. Prepared a dataset of 2,394 pseudo-labeled reviews and grouped negative reviews into four exploratory complaint themes.
+  \item Presented findings and visualizations to stakeholders to identify areas for service improvement.
+\end{itemize}
+\cvproject{Semar -- Wayang Image Recognition}{Bangkit capstone \textperiodcentered{} 2023 \textperiodcentered{} \href{https://github.com/bhazheng/Semar_Machine_Learning/blob/main/Wayang_Characterv2.ipynb}{\underline{Notebook}}}
+\begin{itemize}
+  \item Co-led Semar, an Android app with wayang photo recognition, an encyclopedia, and event listings. Defined scope, gathered requirements, and documented the product lifecycle.
+  \item Fine-tuned a TensorFlow image classifier that reached 91\% test accuracy in the original pre-deduplication evaluation.
+\end{itemize}
+
+\cvsection{Skills}
+\textbf{Analytics:} Statistical analysis, predictive modeling, root cause analysis, market research, process documentation\par
+\textbf{Visualization and reporting:} Power BI, Tableau, Looker Studio, Matplotlib, Seaborn, dashboards, presentations\par
+\textbf{Programming and databases:} Python, SQL, pandas, Excel, Google Sheets, IBM Db2, ERD modeling\par
+\textbf{Machine learning and NLP:} TensorFlow, IndoBERT, sentiment analysis, image classification\par
+\textbf{Business and compliance:} Regulatory benchmarking, capital market regulation, compliance analysis, BRDs, prototyping, digital transformation, enterprise architecture, strategic IS planning, process modeling\par
+\textbf{Languages:} Indonesian (native), English (TOEFL ITP 510)\par
+
+\end{document}
+

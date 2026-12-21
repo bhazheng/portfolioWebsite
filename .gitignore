@@ -34,6 +34,7 @@ lerna-debug.log*
 
 # Visual test & temporary QA artifacts
 screenshots/
+.playwright-mcp/
 .tmp-*/
 
 # AI Harness

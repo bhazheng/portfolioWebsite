@@ -1,0 +1,103 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[sfdefault,lining]{carlito}
+\usepackage[a4paper,margin=16mm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.1pt}
+\pagestyle{empty}
+\raggedright
+\hypersetup{pdftitle={Akbar Lucky Basuki - Data Analyst},pdfauthor={Akbar Lucky Basuki},pdfsubject={Operations Analytics and Business Reporting}}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{7pt}%
+  {\centering\bfseries\fontsize{11}{13}\selectfont #1\par}\nopagebreak
+  \vspace{3pt}{\color{black}\hrule height .4pt}\vspace{2pt}\nopagebreak
+}
+\newcommand{\cventry}[2]{%
+  \par\addvspace{5pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\newcommand{\cvdetail}[2]{%
+  \noindent#1\hfill#2\par\nopagebreak
+}
+\newcommand{\cvteam}[1]{%
+  {\itshape\fontsize{9.6}{10.8}\selectfont #1\par}\nopagebreak
+}
+\newcommand{\cvproject}[2]{%
+  \par\addvspace{5pt}\noindent\textbf{#1}\hfill#2\par\nopagebreak
+}
+\setlist[itemize]{leftmargin=11pt,labelsep=5pt,topsep=.85pt,itemsep=1pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+
+\begin{document}
+\color{black}\fontsize{11}{13.1}\selectfont
+
+{\centering\bfseries\fontsize{23}{27}\selectfont Akbar Lucky Basuki\par}\vspace{3pt}
+{\centering\fontsize{9.5}{12}\selectfont
+Malang, Indonesia (open to relocating to Jakarta)\enspace\textbullet\enspace
+\href{tel:+628999655808}{+62 899 9655 808}\enspace\textbullet\enspace
+\href{mailto:akbarlucky@protonmail.com}{akbarlucky@protonmail.com}\par
+\href{https://www.linkedin.com/in/akbarlucky}{linkedin.com/in/akbarlucky}\enspace\textbullet\enspace
+\href{https://github.com/bhazheng}{github.com/bhazheng}\par}\vspace{1pt}
+
+\cvsection{Professional Summary}
+\textbf{Data analyst} specializing in operational performance and management reporting. I build dashboards to identify bottlenecks and use customer feedback to recommend service improvements. I work with \textbf{SQL, Python, Excel}, Google Sheets, \textbf{Power BI}, and \textbf{Looker Studio}.
+
+\cvsection{Education}
+\cventry{Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{Bachelor of Information Systems, Faculty of Computer Science \textperiodcentered{} GPA 3.77/4.00}{Aug 2020 -- Dec 2024}
+\cventry{Bangkit Academy}{Feb -- Jul 2023}
+Machine Learning Cohort (900 hours) \textperiodcentered{} Final score 88.39/100\par
+
+\cvsection{Work Experience}
+\cventry{PT Pesta Pora Abadi}{Malang, Indonesia}
+\cvdetail{\textbf{Strategic Business Analytic Officer}}{Jun 2026 -- Present}
+\cvteam{Project Management -- External Relation \& Facilities Maintenance}
+\begin{itemize}
+  \item Develop and maintain Power BI and Looker Studio dashboards so \textbf{30+ employees across two departments} can track \textbf{8,000+ operational documents} and prioritize follow-ups on open requests.
+  \item Analyze daily request data in Excel and Google Sheets to identify \textbf{process bottlenecks} and recommend workflow changes that could shorten processing times.
+  \item Created a \textbf{spreadsheet-linked slide template} to reduce manual updates and keep figures consistent across weekly, monthly, and annual management reports and accountability meetings.
+  \item Translate operational findings into \textbf{business requirements} and prototype digital workflows with IT and process owners to simplify routine tasks and reduce manual work.
+\end{itemize}
+\cventry{Otoritas Jasa Keuangan (OJK)}{Central Jakarta, Indonesia}
+\cvdetail{\textbf{Business Analyst Intern}}{Nov 2025 -- May 2026}
+\cvteam{Department of Regulation and Capital Market Development (DPPM)}
+\begin{itemize}
+  \item Compared Indonesian and international capital market rules to inform OJK's draft digital asset regulation.
+  \item Reviewed regional financing guidelines and helped standardize guidance on \textbf{reporting exemptions}.
+  \item Summarized research in \textbf{PowerPoint briefings}, recorded meeting decisions, and tracked follow-up actions.
+\end{itemize}
+\cventry{Faculty of Computer Science, Universitas Brawijaya}{Malang, Indonesia}
+\cvdetail{\textbf{Laboratory Teaching Assistant}}{Sep 2021 -- Jul 2023}
+\begin{itemize}
+  \item Taught programming and databases, developed materials for \textbf{270+ students}, and led workshops on SQL and relational data modeling.
+\end{itemize}
+
+\cvsection{Selected Projects}
+\cvproject{Ajaib Kripto -- Customer Feedback and Sentiment Analysis}{Thesis \textperiodcentered{} \href{https://j-ptiik.ub.ac.id/index.php/j-ptiik/article/download/14709/6555}{\underline{Published paper}}}
+\begin{itemize}
+  \item Processed \textbf{20,000+ app reviews} in Python and selected 2,394 for sentiment analysis.
+  \item Used root cause analysis to identify four recurring themes across \textbf{421 negative reviews}. Recommended changes to improve transaction reliability and user verification.
+\end{itemize}
+\cvproject{Soundwave -- Spotify Listening Dashboard}{Personal project \textperiodcentered{} \href{https://github.com/bhazheng/spotify-dashboard}{\underline{Source code}}}
+\begin{itemize}
+  \item Used \textbf{SQL} to retrieve \textbf{128,466 Spotify plays} and analyzed listening trends across 41 quarters.
+  \item Built an interactive dashboard with nine charts to compare listening patterns over time.
+\end{itemize}
+
+\cvsection{Skills}
+\textbf{Data analysis:} SQL, Python (pandas), Microsoft Excel (PivotTables, XLOOKUP, VLOOKUP), Google Sheets\par
+\textbf{Business intelligence:} Power BI, Looker Studio, Tableau, KPI monitoring\par
+\textbf{Business analysis:} Performance analysis, root cause analysis, requirements gathering, process improvement\par
+\textbf{Reporting:} Data visualization, management reporting, PowerPoint\par
+\textbf{Languages:} Indonesian (native), English (TOEFL ITP 510)\par
+
+\end{document}
